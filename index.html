@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>نامه و کارت پستال سه‌بعدی | @vpnclientpro3</title>
-    <!-- فونت وزیرمتن با فالبک کامل سیستم برای خوانایی حتی در اینترنت کند -->
+    <title>نامه و کارت پستال سه‌بعدی دیجیتال | @vpnclientpro3</title>
+    <!-- فونت وزیرمتن -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -24,14 +24,14 @@
     <style>
         /* تنظیمات پایه و متغیرهای تم */
         :root {
-            --env-body: #0f766e;
-            --env-flap: #0d9488;
-            --env-front: #14b8a6;
-            --env-pocket: #0f766e;
-            --env-shadow: rgba(15, 118, 110, 0.35);
+            --env-body: #4c0519;
+            --env-flap: #6b0f24;
+            --env-front: #7f1d2d;
+            --env-pocket: #580b1c;
+            --env-shadow: rgba(244, 63, 94, 0.35);
             --seal-bg: linear-gradient(135deg, #fde68a 0%, #f59e0b 55%, #b45309 100%);
-            --seal-ring: #fef3c7;
-            --accent-glow: rgba(20, 184, 166, 0.45);
+            --seal-ring: #fff7ed;
+            --accent-glow: rgba(244, 63, 94, 0.55);
         }
 
         * {
@@ -47,44 +47,45 @@
             transition: background 0.7s ease, color 0.4s ease;
         }
 
-        /* ================= تم‌های سه مناسبت ================= */
-        body.theme-nowruz {
-            background:
-                radial-gradient(circle at 15% 20%, rgba(251, 191, 36, 0.18) 0%, transparent 32%),
-                radial-gradient(circle at 85% 15%, rgba(244, 114, 182, 0.18) 0%, transparent 30%),
-                radial-gradient(circle at top right, #d1fae5 0%, #f0fdfa 45%, #fef3c7 100%);
-            color: #064e3b;
-            --env-body: #0f766e;
-            --env-flap: #0d9488;
-            --env-front: #14b8a6;
-            --env-pocket: #0f766e;
-            --env-shadow: rgba(15, 118, 110, 0.35);
-            --seal-bg: linear-gradient(135deg, #fbcfe8 0%, #f472b6 55%, #db2777 100%);
-            --seal-ring: #fdf2f8;
-            --accent-glow: rgba(20, 184, 166, 0.5);
-        }
-
+        /* ================= تم‌های دارک لوکس سه مناسبت ================= */
         body.theme-christmas {
             background:
                 radial-gradient(circle at 18% 22%, rgba(251, 191, 36, 0.16) 0%, transparent 28%),
-                radial-gradient(circle at 82% 18%, rgba(244, 63, 94, 0.24) 0%, transparent 32%),
+                radial-gradient(circle at 82% 18%, rgba(244, 63, 94, 0.25) 0%, transparent 32%),
                 radial-gradient(circle at 50% 85%, rgba(217, 119, 6, 0.14) 0%, transparent 35%),
-                radial-gradient(circle at top, #5e0d1d 0%, #320610 52%, #130308 100%);
+                radial-gradient(circle at top, #5e0d1d 0%, #2b050e 52%, #110207 100%);
             color: #fff1f2;
             --env-body: #4c0519;
             --env-flap: #6b0f24;
             --env-front: #7f1d2d;
             --env-pocket: #580b1c;
-            --env-shadow: rgba(244, 63, 94, 0.32);
+            --env-shadow: rgba(244, 63, 94, 0.35);
             --seal-bg: linear-gradient(135deg, #fde68a 0%, #f59e0b 55%, #b45309 100%);
             --seal-ring: #fff7ed;
             --accent-glow: rgba(244, 63, 94, 0.55);
         }
 
+        body.theme-nowruz {
+            background:
+                radial-gradient(circle at 15% 20%, rgba(251, 191, 36, 0.18) 0%, transparent 32%),
+                radial-gradient(circle at 85% 15%, rgba(45, 212, 191, 0.2) 0%, transparent 30%),
+                radial-gradient(circle at 50% 85%, rgba(244, 114, 182, 0.15) 0%, transparent 35%),
+                radial-gradient(circle at top, #064e3b 0%, #042f2e 52%, #021a19 100%);
+            color: #ecfdf5;
+            --env-body: #0f766e;
+            --env-flap: #0d9488;
+            --env-front: #14b8a6;
+            --env-pocket: #0f766e;
+            --env-shadow: rgba(20, 184, 166, 0.35);
+            --seal-bg: linear-gradient(135deg, #fbcfe8 0%, #f472b6 55%, #db2777 100%);
+            --seal-ring: #fdf2f8;
+            --accent-glow: rgba(45, 212, 191, 0.5);
+        }
+
         body.theme-halloween {
             background:
-                radial-gradient(circle at 20% 20%, rgba(249, 115, 22, 0.15) 0%, transparent 30%),
-                radial-gradient(circle at 80% 15%, rgba(168, 85, 247, 0.2) 0%, transparent 35%),
+                radial-gradient(circle at 20% 20%, rgba(249, 115, 22, 0.16) 0%, transparent 30%),
+                radial-gradient(circle at 80% 15%, rgba(168, 85, 247, 0.22) 0%, transparent 35%),
                 radial-gradient(circle at top, #3b0764 0%, #1e1033 50%, #090514 100%);
             color: #faf5ff;
             --env-body: #3b0764;
@@ -110,10 +111,10 @@
         /* هدر نئونی ظریف */
         @keyframes neonBorderPulse {
             0%, 100% {
-                box-shadow: 0 0 18px var(--accent-glow), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+                box-shadow: 0 0 18px var(--accent-glow), inset 0 1px 0 rgba(255, 255, 255, 0.3);
             }
             50% {
-                box-shadow: 0 0 28px var(--accent-glow), 0 0 10px rgba(251, 191, 36, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+                box-shadow: 0 0 30px var(--accent-glow), 0 0 12px rgba(251, 191, 36, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.5);
             }
         }
         .channel-pill {
@@ -124,26 +125,14 @@
             transform: translateY(-1px);
         }
 
-        /* پنل‌های شیشه‌ای */
+        /* پنل‌های شیشه‌ای لوکس */
         .glass-panel {
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
-            transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
-        }
-        .theme-nowruz .glass-panel {
-            background: rgba(255, 255, 255, 0.78);
-            border: 1px solid rgba(15, 118, 110, 0.2);
-            box-shadow: 0 14px 32px -12px rgba(15, 118, 110, 0.16);
-        }
-        .theme-christmas .glass-panel {
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(251, 191, 36, 0.28);
-            box-shadow: 0 14px 32px -12px rgba(0, 0, 0, 0.48);
-        }
-        .theme-halloween .glass-panel {
             background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(249, 115, 22, 0.28);
-            box-shadow: 0 14px 32px -12px rgba(0, 0, 0, 0.55);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.5);
+            transition: background 0.4s ease, border-color 0.4s ease;
         }
 
         /* ================= پاکت نامه سه‌بعدی ================= */
@@ -159,13 +148,13 @@
             transition: min-height 0.6s cubic-bezier(0.22, 1, 0.36, 1);
         }
         .stage.is-open {
-            min-height: 540px;
+            min-height: 560px;
         }
 
         .envelope-wrapper {
             position: relative;
-            width: min(92vw, 400px);
-            height: min(62vw, 260px);
+            width: min(92vw, 410px);
+            height: min(62vw, 265px);
             cursor: pointer;
             transform-style: preserve-3d;
             transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), margin-top 0.65s ease;
@@ -176,11 +165,11 @@
         }
         .envelope-wrapper.open {
             cursor: default;
-            margin-top: 225px;
+            margin-top: 240px;
         }
         @media (max-width: 480px) {
             .envelope-wrapper.open {
-                margin-top: 245px;
+                margin-top: 260px;
             }
         }
 
@@ -229,13 +218,13 @@
             pointer-events: none;
         }
         .envelope-wrapper.open .letter-card-container {
-            transform: translateY(-215px) scale(1.03);
+            transform: translateY(-225px) scale(1.03);
             z-index: 20;
             pointer-events: auto;
         }
         @media (max-width: 480px) {
             .envelope-wrapper.open .letter-card-container {
-                transform: translateY(-235px) scale(1.02);
+                transform: translateY(-245px) scale(1.02);
             }
         }
 
@@ -244,7 +233,7 @@
             padding: 13px;
             position: relative;
             overflow: hidden;
-            box-shadow: 0 20px 42px -10px rgba(0, 0, 0, 0.38);
+            box-shadow: 0 22px 46px -10px rgba(0, 0, 0, 0.48);
             transition: background 0.4s ease, color 0.4s ease;
         }
         .postcard-inner {
@@ -307,7 +296,7 @@
             clip-path: polygon(0 0, 100% 0, 50% 100%);
             border-top-left-radius: 14px;
             border-top-right-radius: 14px;
-            filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.24));
+            filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.26));
         }
         .envelope-wrapper.open .envelope-flap {
             transform: rotateX(180deg);
@@ -320,15 +309,15 @@
             top: 54%;
             left: 50%;
             transform: translate(-50%, -50%);
-            width: 70px;
-            height: 70px;
+            width: 72px;
+            height: 72px;
             border-radius: 50%;
             background: var(--seal-bg);
             z-index: 10;
             display: flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.32), inset 0 2px 4px rgba(255, 255, 255, 0.45), inset 0 -3px 6px rgba(0, 0, 0, 0.22);
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.36), inset 0 2px 4px rgba(255, 255, 255, 0.45), inset 0 -3px 6px rgba(0, 0, 0, 0.24);
             border: 2.5px solid var(--seal-ring);
             transition: transform 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55), opacity 0.35s ease;
             animation: pulseSeal 2.5s infinite ease-in-out;
@@ -342,11 +331,11 @@
             position: absolute;
             inset: 5px;
             border-radius: 50%;
-            border: 1px dashed rgba(255, 255, 255, 0.7);
+            border: 1px dashed rgba(255, 255, 255, 0.72);
         }
         .envelope-wrapper.open .wax-seal {
             animation: none;
-            transform: translate(-50%, -50%) scale(1.38) rotate(22deg);
+            transform: translate(-50%, -50%) scale(1.4) rotate(22deg);
             opacity: 0;
             pointer-events: none;
         }
@@ -357,51 +346,30 @@
             border-radius: 0.875rem;
             padding: 0.65rem 0.95rem;
             outline: none;
+            background: rgba(0, 0, 0, 0.28);
+            border: 1.5px solid rgba(255, 255, 255, 0.2);
+            color: #fff;
             transition: all 0.25s ease;
         }
-        .theme-nowruz .form-input {
-            background: rgba(255, 255, 255, 0.94);
-            border: 1.5px solid #99f6e4;
-            color: #064e3b;
+        .form-input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
         }
-        .theme-nowruz .form-input:focus {
-            border-color: #0d9488;
-            box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.2);
-        }
-        .theme-christmas .form-input {
-            background: rgba(255, 255, 255, 0.12);
-            border: 1.5px solid rgba(255, 255, 255, 0.25);
-            color: #fff;
-        }
-        .theme-christmas .form-input::placeholder { color: rgba(255, 255, 255, 0.55); }
-        .theme-christmas .form-input:focus {
+        .form-input:focus {
             border-color: #fbbf24;
             box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.22);
         }
-        .theme-halloween .form-input {
-            background: rgba(15, 7, 32, 0.72);
-            border: 1.5px solid rgba(168, 85, 247, 0.35);
-            color: #faf5ff;
-        }
-        .theme-halloween .form-input::placeholder { color: rgba(216, 180, 254, 0.5); }
-        .theme-halloween .form-input:focus {
-            border-color: #f97316;
-            box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.25);
-        }
 
-        /* پنل شخصی‌سازی باز/بسته‌شونده */
-        #customize-panel {
-            transition: max-height 0.5s ease, opacity 0.4s ease;
-            overflow: hidden;
+        /* اسکرول بار ظریف */
+        ::-webkit-scrollbar {
+            width: 6px;
         }
-        #customize-panel.collapsed {
-            max-height: 0;
-            opacity: 0;
-            pointer-events: none;
+        ::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 10px;
         }
-        #customize-panel.expanded {
-            max-height: 1600px;
-            opacity: 1;
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.22);
+            border-radius: 10px;
         }
 
         /* Toast */
@@ -442,7 +410,7 @@
             </a>
 
             <div class="flex items-center gap-1.5 sm:gap-2">
-                <button type="button" onclick="copyChannelId()" class="px-3 py-2 rounded-xl text-xs font-bold bg-black/10 hover:bg-black/20 transition-all active:scale-95 flex items-center gap-1">
+                <button type="button" id="btn-copy-id" class="px-3 py-2 rounded-xl text-xs font-bold bg-white/10 hover:bg-white/20 transition-all active:scale-95 flex items-center gap-1">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
                     <span class="hidden sm:inline">کپی آیدی</span>
                 </button>
@@ -459,21 +427,21 @@
         <!-- عنوان -->
         <div class="text-center mb-4">
             <h1 id="page-heading" class="text-2xl sm:text-3xl font-black mb-1.5 tracking-tight">یک نامه ویژه برای شما رسید!</h1>
-            <p class="text-xs sm:text-sm opacity-85">مناسبت مورد نظر را انتخاب کنید و روی پاکت نامه بزنید تا با افکت سه‌بعدی و موسیقی بی‌کلام باز شود.</p>
+            <p id="page-subheading" class="text-xs sm:text-sm opacity-85">مناسبت مورد نظر را انتخاب کنید و روی پاکت نامه بزنید تا با افکت سه‌بعدی و موسیقی بی‌کلام باز شود.</p>
         </div>
 
-        <!-- انتخابگر بزرگ و واضح سه مناسبت -->
-        <div class="flex justify-center mb-3">
+        <!-- دکمه‌های جابه‌جایی بین سه مناسبت (در حالت گیرنده مخفی می‌شود) -->
+        <div id="holiday-tabs-wrapper" class="flex justify-center mb-3">
             <div class="glass-panel p-1.5 rounded-2xl inline-flex flex-wrap justify-center gap-2">
-                <button type="button" onclick="switchHoliday('nowruz')" id="tab-nowruz" class="px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 opacity-80 hover:opacity-100">
-                    <span>🌸</span>
-                    <span>عید نوروز</span>
-                </button>
-                <button type="button" onclick="switchHoliday('christmas')" id="tab-christmas" class="px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 bg-red-600 text-white shadow-lg">
+                <button type="button" id="tab-christmas" class="px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 bg-rose-600 text-white shadow-lg">
                     <span>🎄</span>
                     <span>کریسمس عاشقانه</span>
                 </button>
-                <button type="button" onclick="switchHoliday('halloween')" id="tab-halloween" class="px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 opacity-80 hover:opacity-100">
+                <button type="button" id="tab-nowruz" class="px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 opacity-80 hover:opacity-100">
+                    <span>🌸</span>
+                    <span>عید نوروز</span>
+                </button>
+                <button type="button" id="tab-halloween" class="px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 opacity-80 hover:opacity-100">
                     <span>🎃</span>
                     <span>هالووین</span>
                 </button>
@@ -482,12 +450,12 @@
 
         <!-- صحنه نمایش پاکت نامه سه‌بعدی -->
         <section class="stage" id="envelope-stage">
-            <div class="envelope-wrapper" id="envelope" onclick="handleEnvelopeClick()" role="button" aria-label="باز کردن پاکت نامه" tabindex="0">
+            <div class="envelope-wrapper" id="envelope" role="button" aria-label="باز کردن پاکت نامه" tabindex="0">
                 <div class="envelope-shadow"></div>
                 <div class="envelope-back"></div>
 
                 <!-- کارت داخل پاکت -->
-                <div class="letter-card-container" onclick="event.stopPropagation()">
+                <div class="letter-card-container" id="card-click-shield">
                     <div id="postcard-capture">
                         <div class="postcard-inner">
                             <div id="card-badge" class="inline-flex items-center gap-1 px-3 py-0.5 rounded-full text-[11px] font-bold mb-2">
@@ -495,7 +463,7 @@
                             </div>
                             <div id="card-icon" class="w-12 h-12 mx-auto mb-1.5 flex items-center justify-center"></div>
                             <h2 id="card-title" class="text-xl sm:text-2xl font-black mb-0.5">کریسمس مبارک عشقم</h2>
-                            <p id="card-subtitle" class="text-[11px] opacity-85 mb-2.5">تقدیم به تنها عشق زندگی‌ام</p>
+                            <p id="card-subtitle" class="text-[11px] opacity-85 mb-2.5">تقدیم به تنها عشق زندگی‌ام ❤️</p>
 
                             <div class="text-xs sm:text-sm font-bold mb-1.5">
                                 <span>تقدیم به: </span>
@@ -506,7 +474,7 @@
 
                             <div class="pt-2 border-t border-current/25 flex items-center justify-between text-[11px]">
                                 <span class="font-bold">از طرف: <span id="preview-sender">عاشق تو</span></span>
-                                <span dir="ltr" class="opacity-80 font-bold">@vpnclientpro3</span>
+                                <span dir="ltr" class="opacity-85 font-bold">@vpnclientpro3</span>
                             </div>
                         </div>
                     </div>
@@ -538,79 +506,140 @@
         </section>
 
         <!-- دکمه‌های عملیاتی زیر پاکت -->
-        <div class="max-w-xl mx-auto mt-2 flex flex-wrap items-center justify-center gap-2.5">
-            <button type="button" onclick="toggleEnvelope()" id="btn-toggle-envelope" class="px-5 py-2.5 rounded-xl font-extrabold text-sm text-white bg-gradient-to-r from-rose-600 via-red-600 to-amber-600 hover:brightness-110 shadow-lg transition-all active:scale-95 flex items-center gap-2">
+        <div class="max-w-2xl mx-auto mt-2 flex flex-wrap items-center justify-center gap-2.5">
+            <button type="button" id="btn-toggle-envelope" class="px-5 py-2.5 rounded-xl font-extrabold text-sm text-white bg-gradient-to-r from-rose-600 via-red-600 to-amber-600 hover:brightness-110 shadow-lg transition-all active:scale-95 flex items-center gap-2">
                 <span id="btn-toggle-icon">💌</span>
                 <span id="btn-toggle-text">باز کردن نامه</span>
             </button>
 
-            <button type="button" onclick="toggleMusic()" id="btn-music" class="px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm glass-panel hover:opacity-90 transition-all active:scale-95 flex items-center gap-1.5">
+            <button type="button" id="btn-music" class="px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm glass-panel hover:bg-white/15 transition-all active:scale-95 flex items-center gap-1.5">
                 <span id="music-icon">🎵</span>
                 <span id="music-text">پخش موسیقی</span>
             </button>
 
-            <button type="button" onclick="downloadCardPng()" id="btn-download" class="px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm glass-panel hover:opacity-90 transition-all active:scale-95 flex items-center gap-1.5">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            <button type="button" id="btn-download" class="px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm glass-panel hover:bg-white/15 transition-all active:scale-95 flex items-center gap-1.5">
+                <span>📥</span>
                 <span>دانلود کارت (PNG)</span>
             </button>
 
-            <button type="button" onclick="copyGreetingText()" class="px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm glass-panel hover:opacity-90 transition-all active:scale-95 flex items-center gap-1.5">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
-                <span>کپی متن تبریک</span>
+            <button type="button" id="btn-share-link" class="px-4 py-2.5 rounded-xl font-extrabold text-xs sm:text-sm text-white bg-gradient-to-r from-indigo-500 to-purple-600 hover:brightness-110 shadow-lg transition-all active:scale-95 flex items-center gap-1.5">
+                <span>🔗</span>
+                <span>ساخت لینک اشتراک تصادفی</span>
+            </button>
+
+            <!-- دکمه فقط در حالت گیرنده نمایش داده می‌شود -->
+            <button type="button" id="btn-create-new" class="hidden px-4 py-2.5 rounded-xl font-extrabold text-xs sm:text-sm text-white bg-gradient-to-r from-emerald-600 to-teal-600 hover:brightness-110 shadow-lg transition-all active:scale-95 flex items-center gap-1.5">
+                <span>➕</span>
+                <span>ساخت کارت جدید</span>
             </button>
         </div>
 
-        <!-- دکمه باز/بستن پنل شخصی‌سازی -->
-        <div class="text-center mt-5">
-            <button type="button" onclick="toggleCustomizePanel()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold glass-panel hover:scale-[1.02] transition-all">
-                <span>🎨</span>
-                <span>انتخاب متن‌های آماده و ویرایش اختصاصی</span>
-                <svg id="chevron-icon" class="w-4 h-4 transition-transform duration-300 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-            </button>
-        </div>
+        <!-- باکس نمایش لینک اشتراک ساخته‌شده -->
+        <section id="share-box" class="hidden max-w-2xl mx-auto mt-4 glass-panel rounded-2xl p-4 sm:p-5 space-y-3 border border-indigo-400/35">
+            <div class="flex items-center justify-between gap-2">
+                <div class="text-sm font-extrabold flex items-center gap-1.5">
+                    <span>🔗</span>
+                    <span>لینک اختصاصی نامه آماده است!</span>
+                </div>
+                <span class="text-[11px] opacity-75">سازگار با GitHub Pages</span>
+            </div>
 
-        <!-- پنل شخصی‌سازی -->
-        <section id="customize-panel" class="expanded max-w-2xl mx-auto mt-4">
-            <div class="glass-panel rounded-3xl p-5 sm:p-6 space-y-4">
-                <div class="flex items-center justify-between border-b border-current/15 pb-2.5">
-                    <h3 class="font-extrabold text-base">شخصی‌سازی کارت داخل پاکت</h3>
-                    <span id="current-holiday-badge" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-black/10">کریسمس عاشقانه</span>
+            <div class="flex flex-col sm:flex-row gap-2">
+                <input id="share-url-input" type="text" readonly dir="ltr" class="form-input text-xs sm:text-sm flex-1 select-all">
+                <button type="button" id="btn-copy-share-url" class="px-4 py-2.5 rounded-xl text-xs font-extrabold text-white bg-indigo-600 hover:bg-indigo-700 transition-all active:scale-95 shrink-0">
+                    📋 کپی لینک
+                </button>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+                <a id="link-telegram" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-sky-500 hover:bg-sky-600 transition-all active:scale-95 flex items-center gap-1.5">
+                    <span>✈️</span>
+                    <span>ارسال مستقیم در تلگرام</span>
+                </a>
+                <a id="link-whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 transition-all active:scale-95 flex items-center gap-1.5">
+                    <span>💬</span>
+                    <span>ارسال مستقیم در واتساپ</span>
+                </a>
+                <button type="button" id="btn-copy-text" class="px-4 py-2 rounded-xl text-xs font-bold bg-white/10 hover:bg-white/20 transition-all active:scale-95 flex items-center gap-1.5">
+                    <span>📝</span>
+                    <span>کپی متن تبریک</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- پنل شخصی‌سازی کامل (در حالت گیرنده مخفی می‌شود) -->
+        <section id="customize-panel" class="max-w-2xl mx-auto mt-6">
+            <div class="glass-panel rounded-3xl p-5 sm:p-6 space-y-5">
+                <div class="flex items-center justify-between border-b border-white/15 pb-3">
+                    <h3 class="font-extrabold text-base sm:text-lg flex items-center gap-2">
+                        <span>🎨</span>
+                        <span>شخصی‌سازی کارت پستال</span>
+                    </h3>
+                    <span id="current-holiday-badge" class="text-xs font-bold px-3 py-1 rounded-xl bg-white/10">کریسمس عاشقانه</span>
                 </div>
 
                 <!-- تم رنگی کارت -->
                 <div>
-                    <label class="block text-xs font-bold mb-2">انتخاب طرح رنگی کارت:</label>
+                    <label class="block text-xs font-bold mb-2 opacity-90">انتخاب طرح رنگی کارت:</label>
                     <div id="style-selector" class="grid grid-cols-3 gap-2.5"></div>
                 </div>
 
                 <!-- نام گیرنده و فرستنده -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
-                        <label for="input-recipient" class="block text-xs font-bold mb-1">نام گیرنده:</label>
-                        <input id="input-recipient" type="text" class="form-input text-sm" oninput="updatePreview()">
+                        <label for="input-recipient" class="block text-xs font-bold mb-1 opacity-90">نام گیرنده:</label>
+                        <input id="input-recipient" type="text" class="form-input text-sm" placeholder="مثلاً: عشق همیشگی من">
                     </div>
                     <div>
-                        <label for="input-sender" class="block text-xs font-bold mb-1">نام فرستنده:</label>
-                        <input id="input-sender" type="text" class="form-input text-sm" oninput="updatePreview()">
+                        <label for="input-sender" class="block text-xs font-bold mb-1 opacity-90">نام فرستنده:</label>
+                        <input id="input-sender" type="text" class="form-input text-sm" placeholder="مثلاً: عاشق تو">
                     </div>
                 </div>
 
                 <!-- پیام‌های آماده + دکمه تصادفی -->
                 <div>
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-                        <label class="block text-xs font-bold">متن‌های آماده و شیک (<span id="preset-count">12</span> متن):</label>
-                        <button type="button" onclick="pickRandomPreset()" class="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-gradient-to-r from-rose-500 to-amber-500 text-white shadow hover:brightness-110 active:scale-95 transition-all flex items-center gap-1">
+                        <label class="block text-xs font-bold opacity-90">
+                            متن‌های آماده (<span id="preset-count">12</span> متن):
+                        </label>
+                        <button type="button" id="btn-random-preset" class="px-3.5 py-1.5 rounded-xl text-xs font-extrabold bg-gradient-to-r from-rose-500 to-amber-500 text-white shadow hover:brightness-110 active:scale-95 transition-all flex items-center gap-1">
                             <span>🎲</span>
                             <span>متن تصادفی</span>
                         </button>
                     </div>
-                    <div id="presets-container" class="flex flex-col gap-2 max-h-60 overflow-y-auto pl-1"></div>
+                    <div id="presets-container" class="flex flex-col gap-2 max-h-56 overflow-y-auto pl-1"></div>
                 </div>
 
-                <!-- ویرایش آزاد متن -->
-                <div>
-                    <label for="input-message" class="block text-xs font-bold mb-1">متن تبریک (قابل ویرایش):</label>
-                    <textarea id="input-message" rows="3" class="form-input text-sm leading-relaxed resize-none" oninput="updatePreview()"></textarea>
+                <!-- متن دلخواه من با شمارنده و localStorage -->
+                <div class="pt-4 border-t border-white/15 space-y-2.5">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <label for="input-message" class="block text-xs sm:text-sm font-extrabold flex items-center gap-1.5">
+                            <span>✍️</span>
+                            <span>متن دلخواه من (اعمال آنی روی کارت):</span>
+                        </label>
+                        <span id="char-count" class="text-[11px] font-bold opacity-80">0 کاراکتر</span>
+                    </div>
+
+                    <textarea id="input-message" rows="4" class="form-input text-sm leading-relaxed resize-y" placeholder="متن دلخواه خود را اینجا بنویسید تا فوراً روی کارت قرار بگیرد و در لینک اشتراک ذخیره شود..."></textarea>
+
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button type="button" id="btn-save-custom" class="px-4 py-2 rounded-xl text-xs font-extrabold text-white bg-gradient-to-r from-emerald-600 to-teal-600 hover:brightness-110 shadow transition-all active:scale-95 flex items-center gap-1.5">
+                            <span>💾</span>
+                            <span>ذخیره در لیست من</span>
+                        </button>
+                        <button type="button" id="btn-clear-custom" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-white/10 hover:bg-white/20 transition-all active:scale-95 flex items-center gap-1">
+                            <span>🗑️</span>
+                            <span>پاک کردن متن</span>
+                        </button>
+                    </div>
+
+                    <!-- لیست متن‌های ذخیره‌شده -->
+                    <div class="pt-1">
+                        <div class="text-[11px] font-bold opacity-80 mb-1.5">
+                            متن‌های ذخیره‌شده من (<span id="saved-count">0</span>):
+                        </div>
+                        <div id="saved-messages-container" class="flex flex-col gap-2 max-h-48 overflow-y-auto pl-1"></div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -623,685 +652,879 @@
     </main>
 
     <!-- نوتیفیکیشن Toast -->
-    <div id="toast" class="px-5 py-3 rounded-2xl bg-gray-900 text-white text-xs sm:text-sm font-bold shadow-2xl flex items-center gap-2 border border-white/10">
+    <div id="toast" class="px-5 py-3 rounded-2xl bg-gray-900/95 text-white text-xs sm:text-sm font-bold shadow-2xl flex items-center gap-2 border border-white/15">
         <span id="toast-icon">✅</span>
         <span id="toast-text">انجام شد</span>
     </div>
 
     <script>
-        /* =====================================================
-           دیتای کامل سه مناسبت (نوروز، کریسمس، هالووین)
-           ===================================================== */
-        const HOLIDAYS = {
-            nowruz: {
-                label: 'عید نوروز',
-                title: 'نوروزتان پیروز',
-                subtitle: 'سال نو و بهار طبیعت مبارک',
-                badge: '🌸 بهار ۱۴۰۵ مبارک 🌸',
-                sealEmoji: '🌸',
-                defaultRecipient: 'دوست عزیز و گرامی',
-                defaultSender: 'همراه همیشگی شما',
-                particles: ['🌸', '🌺', '🌿', '🍃', '✨', '🌼'],
-                burstColors: ['#10b981', '#fbbf24', '#f472b6', '#2dd4bf', '#ffffff'],
-                toggleBtnClass: 'px-5 py-2.5 rounded-xl font-extrabold text-sm text-white bg-gradient-to-r from-teal-600 to-emerald-600 hover:brightness-110 shadow-lg transition-all active:scale-95 flex items-center gap-2',
-                svg: `<svg viewBox="0 0 64 64" class="w-12 h-12 drop-shadow" fill="none">
-                        <circle cx="32" cy="32" r="9" fill="#fbbf24"/>
-                        <path d="M32 10C36 10 38 19 32 23C26 19 28 10 32 10Z" fill="#f472b6"/>
-                        <path d="M32 54C36 54 38 45 32 41C26 45 28 54 32 54Z" fill="#f472b6"/>
-                        <path d="M10 32C10 36 19 38 23 32C19 26 10 28 10 32Z" fill="#fb7185"/>
-                        <path d="M54 32C54 36 45 38 41 32C45 26 54 28 54 32Z" fill="#fb7185"/>
-                      </svg>`,
-                styles: [
-                    { name: 'بهار زمردی', swatch: 'linear-gradient(135deg,#059669,#a7f3d0)', bg: 'linear-gradient(145deg,#064e3b,#059669,#10b981)', c1: '#064e3b', c2: '#10b981', color: '#ffffff', badgeBg: 'rgba(254,240,138,0.22)', badgeColor: '#fef08a' },
-                    { name: 'شکوفه صورتی', swatch: 'linear-gradient(135deg,#db2777,#fbcfe8)', bg: 'linear-gradient(145deg,#fff1f2,#ffe4e6,#fce7f3)', c1: '#fff1f2', c2: '#fbcfe8', color: '#881337', badgeBg: 'rgba(219,39,119,0.12)', badgeColor: '#be185d' },
-                    { name: 'فیروزه و طلا', swatch: 'linear-gradient(135deg,#0f766e,#f59e0b)', bg: 'linear-gradient(145deg,#115e59,#0d9488,#d97706)', c1: '#115e59', c2: '#d97706', color: '#fefce8', badgeBg: 'rgba(253,224,71,0.2)', badgeColor: '#fef08a' }
-                ],
-                presets: [
-                    'بهار می‌آید تا بگوید همیشه فرصتی تازه برای شکفتن هست. نوروز باستانی و سال نو را به شما و خانواده محترمتان صمیمانه تبریک می‌گویم. 🌸',
-                    'آغاز سال نو با لبخند، سلامتی، برکت و روزهایی پر از اتفاق‌های خوب برای شما و عزیزانتان آرزومندم. عیدتان مبارک! ✨',
-                    'هزاران تبریک بهاری تقدیم به وجود نازنینتان. امیدوارم در سال جدید، تمامی آرزوهای قشنگتان به زیباترین شکل محقق شود. 🌺',
-                    'یا مقلب القلوب و الابصار؛ در آستانه بهار، دلتان سبز، لبتان خندان و جیب‌تان پر از برکت باشد. نوروزتان فرخنده باد! 🌿',
-                    'سال نو یعنی صفحه سفید دیگری از کتاب زندگی؛ آرزو می‌کنم زیباترین خط‌ها را با جوهر عشق، موفقیت و آرامش در آن بنویسید. 📖🌸',
-                    'بهار که از راه می‌رسد، بوی تازگی و امید همه‌جا را پر می‌کند. برایتان سالی سرشار از تندرستی، شادی‌های بی‌دلیل و پیروزی‌های بزرگ می‌خواهم. 💚',
-                    'عید نوروز، جشن شکوفایی و مهربانی مبارک! هر روزتان نوروز و نوروزتان پیروز و پر از خبرهای خوش باشد. 🌼',
-                    'در این لحظات ناب تحویل سال، بهترین دعاها را بدرقه راهتان می‌کنم؛ باشد که در سال جدید تنها اشک شوق در چشمانتان بدرخشد. 🌟',
-                    'شکوفه‌های بهاری به اندازه دل مهربان شما زیبا نیستند. نوروز ۱۴۰۵ را از صمیم قلب به شما تبریک می‌گویم. 🌸❤️',
-                    'آغاز فصل تازه طبیعت، فرصتی برای رها کردن غم‌های دیروز و در آغوش گرفتن امیدهای فرداست. سال نو بر شما مبارک! 🍃',
-                    'از خدا می‌خواهم در سال جدید، آرامش مهمان همیشگی خانه‌تان، شادی همسفر لحظه‌هایتان و موفقیت پاداش تلاش‌هایتان باشد. 🕊️✨',
-                    'هفت‌سین زندگی‌تان همیشه پر از سعادت، سلامتی، سرزندگی، سرافرازی، سرور، سخاوت و سبزترین لحظه‌ها باد! نوروزتان مبارک. 🥗🌸'
-                ]
-            },
-            christmas: {
-                label: 'کریسمس عاشقانه',
-                title: 'کریسمس مبارک عشقم',
-                subtitle: 'تقدیم به تنها عشق زندگی‌ام ❤️',
-                badge: '🎄 تقدیم به عشق همیشگی ❄️',
-                sealEmoji: '❤️🎄',
-                defaultRecipient: 'عشق همیشگی من ❤️',
-                defaultSender: 'عاشق تو',
-                particles: ['❄️', '❅', '❤️', '✨', '💖', '🎄'],
-                burstColors: ['#f43f5e', '#fbbf24', '#ef4444', '#ffffff', '#fda4af', '#fde68a'],
-                toggleBtnClass: 'px-5 py-2.5 rounded-xl font-extrabold text-sm text-white bg-gradient-to-r from-rose-600 via-red-600 to-amber-600 hover:brightness-110 shadow-lg shadow-rose-900/40 transition-all active:scale-95 flex items-center gap-2',
-                svg: `<svg viewBox="0 0 64 64" class="w-12 h-12 drop-shadow" fill="none">
-                        <path d="M32 54s-18-10.8-22-22.5C6.8 22.2 12.8 14 21.5 14c4.7 0 8.2 2.4 10.5 6 2.3-3.6 5.8-6 10.5-6 8.7 0 14.7 8.2 11.5 17.5C50 43.2 32 54 32 54z" fill="#f43f5e"/>
-                        <path d="M32 8l2 4.5 4.8.4-3.6 3.2 1.1 4.7L32 18.2l-4.3 2.6 1.1-4.7-3.6-3.2 4.8-.4L32 8z" fill="#fde68a"/>
-                      </svg>`,
-                styles: [
-                    { name: 'زرشکی و طلا', swatch: 'linear-gradient(135deg,#4c0519,#e11d48,#f59e0b)', bg: 'linear-gradient(145deg,#3b0714,#7f1d2d,#be123c)', c1: '#3b0714', c2: '#be123c', color: '#fff1f2', badgeBg: 'rgba(251,191,36,0.2)', badgeColor: '#fde68a' },
-                    { name: 'شب برفی عشق', swatch: 'linear-gradient(135deg,#0f172a,#881337)', bg: 'linear-gradient(145deg,#0f172a,#4c0519,#9f1239)', c1: '#0f172a', c2: '#9f1239', color: '#fff1f2', badgeBg: 'rgba(253,164,175,0.2)', badgeColor: '#fecdd3' },
-                    { name: 'کاج و یاقوت', swatch: 'linear-gradient(135deg,#064e3b,#be123c)', bg: 'linear-gradient(145deg,#022c22,#065f46,#881337)', c1: '#022c22', c2: '#881337', color: '#fef2f2', badgeBg: 'rgba(251,191,36,0.2)', badgeColor: '#fef08a' }
-                ],
-                presets: [
-                    'عزیزتر از جانم، کریسمس واقعی وقتی شروع شد که تو وارد زندگی‌ام شدی. تمام آرزوهای زیر درختم فقط یک چیز است: داشتنِ همیشگی تو. سال نو میلادی کنار تو زیباترین هدیه دنیاست. ❤️🎄',
-                    'در این شب سرد و برفی کریسمس، تنها گرمایی که دلم را آرام می‌کند، یاد تو و لبخند شیرینت است. تقدیم به تنها عشق زندگی‌ام؛ میلاد مسیح و سال نو بر ما مبارک. ✨❤️',
-                    'می‌گویند بابانوئل آرزوها را برآورده می‌کند، اما تو بزرگ‌ترین آرزویی هستی که سال‌ها پیش برآورده شدی. کریسمس مبارک بهترینم، دوستت دارم تا ابد. 🎅💖',
-                    'زیر بارش برف‌های کریسمس، دست‌هایت را محکم‌تر می‌گیرم و به خدا شکر می‌کنم که تو را دارم. سال نو میلادی آغاز فصلی تازه‌تر از عاشقی‌مان باشد. ❄️❤️',
-                    'اگر قرار باشد هزار بار دیگر به دنیا بیایم، باز هم در هر کریسمس فقط تو را آرزو می‌کنم. هدیه من به تو قلبی است که تا همیشه به نام تو می‌تپد. 🎁❤️',
-                    'نور چراغ‌های کریسمس هیچ‌وقت به زیبایی برق چشم‌های تو نیست. ممنون که با بودنت به تمام روزهای سرد من گرما و روشنایی می‌بخشی. سال نو مبارک عشقم! ✨🥰',
-                    'کریسمس امسال برایم معنایی دیگر دارد، چون زیباترین اتفاق زندگی‌ام را کنار خودم دارم. تو معجزه‌ی همیشگی منی. دوستت دارم بیش از آنچه در کلمات بگنجد. 🎄💞',
-                    'صدای زنگوله‌های کریسمس، ترانه‌ی دلتنگی من برای توست. کاش تمام سال مثل شب کریسمس پر از نور، آرامش و بوسه‌های گرم کنار تو باشد. ❤️🔔',
-                    'تقدیم به عشق بی‌همتایم؛ در تقویم دلم، هر روزی که کنار تو می‌گذرد جشن است و کریسمس بهانه‌ای شیرین برای گفتن دوباره این جمله که: عاشقانه دوستت دارم! 🌹❄️',
-                    'زیباترین درخت کریسمس هم بدون تو بی‌روح است. تو تزیینِ قشنگِ تمام لحظه‌های منی. امیدوارم سال جدید میلادی پر از خنده‌های دو نفره و خاطرات ناب باشد. 🌲❤️',
-                    'در شب‌های برفی و جادویی آخر سال، تنها یک دعا دارم؛ اینکه سایه مهربانت همیشه روی زندگی‌ام باشد. کریسمس مبارک پناهِ امن دلم. 🕯️❤️',
-                    'تو نه تنها عشق من، بلکه زیباترین داستانِ تمام سال‌های منی. بیاییم سال نو میلادی را با یک آغوش گرم و قولی برای همیشه ماندن شروع کنیم. 💫💖'
-                ]
-            },
-            halloween: {
-                label: 'هالووین',
-                title: 'هالووین مبارک',
-                subtitle: 'Happy Halloween • Trick or Treat',
-                badge: '🦇 شب جادویی و مرموز 🦇',
-                sealEmoji: '🎃',
-                defaultRecipient: 'دوستِ ماجراجو',
-                defaultSender: 'همراه شبح‌زده تو',
-                particles: ['🎃', '🦇', '👻', '✨', '🌙'],
-                burstColors: ['#f97316', '#a855f7', '#fbbf24', '#c084fc', '#ffedd5'],
-                toggleBtnClass: 'px-5 py-2.5 rounded-xl font-extrabold text-sm text-white bg-gradient-to-r from-orange-500 to-purple-700 hover:brightness-110 shadow-lg transition-all active:scale-95 flex items-center gap-2',
-                svg: `<svg viewBox="0 0 64 64" class="w-12 h-12 drop-shadow" fill="none">
-                        <path d="M30 14C30 10 34 8 36 8C37 11 35 15 34 17H30V14Z" fill="#22c55e"/>
-                        <ellipse cx="32" cy="37" rx="22" ry="18" fill="#f97316"/>
-                        <polygon points="22,30 27,36 18,36" fill="#1e1b4b"/>
-                        <polygon points="42,30 46,36 37,36" fill="#1e1b4b"/>
-                        <path d="M21 45Q32 52 43 45L40 48L36 46L32 49L28 46L24 48L21 45Z" fill="#1e1b4b"/>
-                      </svg>`,
-                styles: [
-                    { name: 'کدو و بنفش', swatch: 'linear-gradient(135deg,#581c87,#f97316)', bg: 'linear-gradient(145deg,#1e0b36,#4c1d95,#ea580c)', c1: '#1e0b36', c2: '#ea580c', color: '#fff7ed', badgeBg: 'rgba(249,115,22,0.25)', badgeColor: '#fed7aa' },
-                    { name: 'تاریکی شب', swatch: 'linear-gradient(135deg,#09090b,#ea580c)', bg: 'linear-gradient(145deg,#09090b,#18181b,#431407)', c1: '#09090b', c2: '#431407', color: '#ffedd5', badgeBg: 'rgba(249,115,22,0.2)', badgeColor: '#fdba74' },
-                    { name: 'جادوی بنفش', swatch: 'linear-gradient(135deg,#3b0764,#a855f7)', bg: 'linear-gradient(145deg,#2e1065,#581c87,#7e22ce)', c1: '#2e1065', c2: '#7e22ce', color: '#faf5ff', badgeBg: 'rgba(216,180,254,0.2)', badgeColor: '#f3e8ff' }
-                ],
-                presets: [
-                    'هالووین مبارک! امیدوارم امشب پر از لحظات هیجان‌انگیز، خنده‌های بلند و شکلات‌های خوشمزه باشد. Trick or Treat! 🎃',
-                    'در جادویی‌ترین و مرموزترین شب سال، برایتان شبی پر از اتفاق‌های ترسناکِ دوست‌داشتنی و خاطرات ناب آرزو می‌کنم! 🦇✨',
-                    'امشب خفاش‌ها و کدو تنبل‌ها خبر آورده‌اند که یک شب فوق‌العاده در انتظار شماست. Happy Halloween! 👻',
-                    'جشن ارواح و فانوس‌ها مبارک! مراقب باشید امشب لبخند از روی صورتتان محو نشود. 🎃🌙',
-                    'اگر در خانه را زدند و گفتند شکلات یا شرارت، بدانید یک دوست با کلی انرژی خوب پشت در است! هالووین مبارک. 🍬'
-                ]
-            }
-        };
+        (function () {
+            'use strict';
 
-        let currentHoliday = 'christmas';
-        let currentStyleIndex = 0;
-        let isEnvelopeOpen = false;
+            /* =====================================================
+               دیتای کامل سه مناسبت (کریسمس عاشقانه، عید نوروز، هالووین)
+               ===================================================== */
+            const HOLIDAYS = {
+                christmas: {
+                    label: 'کریسمس عاشقانه',
+                    title: 'کریسمس مبارک عشقم',
+                    subtitle: 'تقدیم به تنها عشق زندگی‌ام ❤️',
+                    badge: '🎄 تقدیم به عشق همیشگی ❄️',
+                    sealEmoji: '❤️🎄',
+                    defaultRecipient: 'عشق همیشگی من ❤️',
+                    defaultSender: 'عاشق تو',
+                    particles: ['❄️', '❅', '❤️', '✨', '💖', '🎄'],
+                    burstColors: ['#f43f5e', '#fbbf24', '#ef4444', '#ffffff', '#fda4af', '#fde68a'],
+                    toggleBtnClass: 'px-5 py-2.5 rounded-xl font-extrabold text-sm text-white bg-gradient-to-r from-rose-600 via-red-600 to-amber-600 hover:brightness-110 shadow-lg shadow-rose-900/40 transition-all active:scale-95 flex items-center gap-2',
+                    activeTabClass: 'px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 bg-rose-600 text-white shadow-lg',
+                    svg: `<svg viewBox="0 0 64 64" class="w-12 h-12 drop-shadow" fill="none">
+                            <path d="M32 54s-18-10.8-22-22.5C6.8 22.2 12.8 14 21.5 14c4.7 0 8.2 2.4 10.5 6 2.3-3.6 5.8-6 10.5-6 8.7 0 14.7 8.2 11.5 17.5C50 43.2 32 54 32 54z" fill="#f43f5e"/>
+                            <path d="M32 8l2 4.5 4.8.4-3.6 3.2 1.1 4.7L32 18.2l-4.3 2.6 1.1-4.7-3.6-3.2 4.8-.4L32 8z" fill="#fde68a"/>
+                          </svg>`,
+                    styles: [
+                        { name: 'زرشکی و طلا', swatch: 'linear-gradient(135deg,#4c0519,#e11d48,#f59e0b)', bg: 'linear-gradient(145deg,#3b0714,#7f1d2d,#be123c)', c1: '#3b0714', c2: '#be123c', color: '#fff1f2', badgeBg: 'rgba(251,191,36,0.22)', badgeColor: '#fde68a' },
+                        { name: 'شب برفی عشق', swatch: 'linear-gradient(135deg,#0f172a,#881337)', bg: 'linear-gradient(145deg,#0f172a,#4c0519,#9f1239)', c1: '#0f172a', c2: '#9f1239', color: '#fff1f2', badgeBg: 'rgba(253,164,175,0.22)', badgeColor: '#fecdd3' },
+                        { name: 'کاج و یاقوت', swatch: 'linear-gradient(135deg,#064e3b,#be123c)', bg: 'linear-gradient(145deg,#022c22,#065f46,#881337)', c1: '#022c22', c2: '#881337', color: '#fef2f2', badgeBg: 'rgba(251,191,36,0.22)', badgeColor: '#fef08a' }
+                    ],
+                    presets: [
+                        'عزیزتر از جانم، کریسمس واقعی وقتی شروع شد که تو وارد زندگی‌ام شدی. تمام آرزوهای زیر درختم فقط یک چیز است: داشتنِ همیشگی تو. سال نو میلادی کنار تو زیباترین هدیه دنیاست. ❤️🎄',
+                        'در این شب سرد و برفی کریسمس، تنها گرمایی که دلم را آرام می‌کند، یاد تو و لبخند شیرینت است. تقدیم به تنها عشق زندگی‌ام؛ میلاد مسیح و سال نو بر ما مبارک. ✨❤️',
+                        'می‌گویند بابانوئل آرزوها را برآورده می‌کند، اما تو بزرگ‌ترین آرزویی هستی که سال‌ها پیش برآورده شدی. کریسمس مبارک بهترینم، دوستت دارم تا ابد. 🎅💖',
+                        'زیر بارش برف‌های کریسمس، دست‌هایت را محکم‌تر می‌گیرم و به خدا شکر می‌کنم که تو را دارم. سال نو میلادی آغاز فصلی تازه‌تر از عاشقی‌مان باشد. ❄️❤️',
+                        'اگر قرار باشد هزار بار دیگر به دنیا بیایم، باز هم در هر کریسمس فقط تو را آرزو می‌کنم. هدیه من به تو قلبی است که تا همیشه به نام تو می‌تپد. 🎁❤️',
+                        'نور چراغ‌های کریسمس هیچ‌وقت به زیبایی برق چشم‌های تو نیست. ممنون که با بودنت به تمام روزهای سرد من گرما و روشنایی می‌بخشی. سال نو مبارک عشقم! ✨🥰',
+                        'کریسمس امسال برایم معنایی دیگر دارد، چون زیباترین اتفاق زندگی‌ام را کنار خودم دارم. تو معجزه‌ی همیشگی منی. دوستت دارم بیش از آنچه در کلمات بگنجد. 🎄💞',
+                        'صدای زنگوله‌های کریسمس، ترانه‌ی دلتنگی من برای توست. کاش تمام سال مثل شب کریسمس پر از نور، آرامش و بوسه‌های گرم کنار تو باشد. ❤️🔔',
+                        'تقدیم به عشق بی‌همتایم؛ در تقویم دلم، هر روزی که کنار تو می‌گذرد جشن است و کریسمس بهانه‌ای شیرین برای گفتن دوباره این جمله که: عاشقانه دوستت دارم! 🌹❄️',
+                        'زیباترین درخت کریسمس هم بدون تو بی‌روح است. تو تزیینِ قشنگِ تمام لحظه‌های منی. امیدوارم سال جدید میلادی پر از خنده‌های دو نفره و خاطرات ناب باشد. 🌲❤️',
+                        'در شب‌های برفی و جادویی آخر سال، تنها یک دعا دارم؛ اینکه سایه مهربانت همیشه روی زندگی‌ام باشد. کریسمس مبارک پناهِ امن دلم. 🕯️❤️',
+                        'تو نه تنها عشق من، بلکه زیباترین داستانِ تمام سال‌های منی. بیاییم سال نو میلادی را با یک آغوش گرم و قولی برای همیشه ماندن شروع کنیم. 💫💖'
+                    ]
+                },
+                nowruz: {
+                    label: 'عید نوروز',
+                    title: 'نوروزتان پیروز',
+                    subtitle: 'سال نو و بهار طبیعت مبارک',
+                    badge: '🌸 بهار ۱۴۰۵ مبارک 🌸',
+                    sealEmoji: '🌸',
+                    defaultRecipient: 'دوست عزیز و گرامی',
+                    defaultSender: 'همراه همیشگی شما',
+                    particles: ['🌸', '🌺', '🌿', '🍃', '✨', '🌼'],
+                    burstColors: ['#10b981', '#fbbf24', '#f472b6', '#2dd4bf', '#ffffff'],
+                    toggleBtnClass: 'px-5 py-2.5 rounded-xl font-extrabold text-sm text-white bg-gradient-to-r from-teal-600 to-emerald-600 hover:brightness-110 shadow-lg transition-all active:scale-95 flex items-center gap-2',
+                    activeTabClass: 'px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 bg-teal-600 text-white shadow-lg',
+                    svg: `<svg viewBox="0 0 64 64" class="w-12 h-12 drop-shadow" fill="none">
+                            <circle cx="32" cy="32" r="9" fill="#fbbf24"/>
+                            <path d="M32 10C36 10 38 19 32 23C26 19 28 10 32 10Z" fill="#f472b6"/>
+                            <path d="M32 54C36 54 38 45 32 41C26 45 28 54 32 54Z" fill="#f472b6"/>
+                            <path d="M10 32C10 36 19 38 23 32C19 26 10 28 10 32Z" fill="#fb7185"/>
+                            <path d="M54 32C54 36 45 38 41 32C45 26 54 28 54 32Z" fill="#fb7185"/>
+                          </svg>`,
+                    styles: [
+                        { name: 'بهار زمردی', swatch: 'linear-gradient(135deg,#059669,#a7f3d0)', bg: 'linear-gradient(145deg,#064e3b,#059669,#10b981)', c1: '#064e3b', c2: '#10b981', color: '#ffffff', badgeBg: 'rgba(254,240,138,0.22)', badgeColor: '#fef08a' },
+                        { name: 'شکوفه صورتی', swatch: 'linear-gradient(135deg,#db2777,#fbcfe8)', bg: 'linear-gradient(145deg,#fff1f2,#ffe4e6,#fce7f3)', c1: '#fff1f2', c2: '#fbcfe8', color: '#881337', badgeBg: 'rgba(219,39,119,0.14)', badgeColor: '#be185d' },
+                        { name: 'فیروزه و طلا', swatch: 'linear-gradient(135deg,#0f766e,#f59e0b)', bg: 'linear-gradient(145deg,#115e59,#0d9488,#d97706)', c1: '#115e59', c2: '#d97706', color: '#fefce8', badgeBg: 'rgba(253,224,71,0.22)', badgeColor: '#fef08a' }
+                    ],
+                    presets: [
+                        'بهار می‌آید تا بگوید همیشه فرصتی تازه برای شکفتن هست. نوروز باستانی و سال نو را به شما و خانواده محترمتان صمیمانه تبریک می‌گویم. 🌸',
+                        'آغاز سال نو با لبخند، سلامتی، برکت و روزهایی پر از اتفاق‌های خوب برای شما و عزیزانتان آرزومندم. عیدتان مبارک! ✨',
+                        'هزاران تبریک بهاری تقدیم به وجود نازنینتان. امیدوارم در سال جدید، تمامی آرزوهای قشنگتان به زیباترین شکل محقق شود. 🌺',
+                        'یا مقلب القلوب و الابصار؛ در آستانه بهار، دلتان سبز، لبتان خندان و جیب‌تان پر از برکت باشد. نوروزتان فرخنده باد! 🌿',
+                        'سال نو یعنی صفحه سفید دیگری از کتاب زندگی؛ آرزو می‌کنم زیباترین خط‌ها را با جوهر عشق، موفقیت و آرامش در آن بنویسید. 📖🌸',
+                        'بهار که از راه می‌رسد، بوی تازگی و امید همه‌جا را پر می‌کند. برایتان سالی سرشار از تندرستی، شادی‌های بی‌دلیل و پیروزی‌های بزرگ می‌خواهم. 💚',
+                        'عید نوروز، جشن شکوفایی و مهربانی مبارک! هر روزتان نوروز و نوروزتان پیروز و پر از خبرهای خوش باشد. 🌼',
+                        'در این لحظات ناب تحویل سال، بهترین دعاها را بدرقه راهتان می‌کنم؛ باشد که در سال جدید تنها اشک شوق در چشمانتان بدرخشد. 🌟',
+                        'شکوفه‌های بهاری به اندازه دل مهربان شما زیبا نیستند. نوروز ۱۴۰۵ را از صمیم قلب به شما تبریک می‌گویم. 🌸❤️',
+                        'آغاز فصل تازه طبیعت، فرصتی برای رها کردن غم‌های دیروز و در آغوش گرفتن امیدهای فرداست. سال نو بر شما مبارک! 🍃',
+                        'از خدا می‌خواهم در سال جدید، آرامش مهمان همیشگی خانه‌تان، شادی همسفر لحظه‌هایتان و موفقیت پاداش تلاش‌هایتان باشد. 🕊️✨',
+                        'هفت‌سین زندگی‌تان همیشه پر از سعادت، سلامتی، سرزندگی، سرافرازی، سرور، سخاوت و سبزترین لحظه‌ها باد! نوروزتان مبارک. 🥗🌸'
+                    ]
+                },
+                halloween: {
+                    label: 'هالووین',
+                    title: 'هالووین مبارک',
+                    subtitle: 'Happy Halloween • Trick or Treat',
+                    badge: '🦇 شب جادویی و مرموز 🦇',
+                    sealEmoji: '🎃',
+                    defaultRecipient: 'دوستِ ماجراجو',
+                    defaultSender: 'همراه شبح‌زده تو',
+                    particles: ['🎃', '🦇', '👻', '✨', '🌙'],
+                    burstColors: ['#f97316', '#a855f7', '#fbbf24', '#c084fc', '#ffedd5'],
+                    toggleBtnClass: 'px-5 py-2.5 rounded-xl font-extrabold text-sm text-white bg-gradient-to-r from-orange-500 to-purple-700 hover:brightness-110 shadow-lg transition-all active:scale-95 flex items-center gap-2',
+                    activeTabClass: 'px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 bg-orange-500 text-white shadow-lg',
+                    svg: `<svg viewBox="0 0 64 64" class="w-12 h-12 drop-shadow" fill="none">
+                            <path d="M30 14C30 10 34 8 36 8C37 11 35 15 34 17H30V14Z" fill="#22c55e"/>
+                            <ellipse cx="32" cy="37" rx="22" ry="18" fill="#f97316"/>
+                            <polygon points="22,30 27,36 18,36" fill="#1e1b4b"/>
+                            <polygon points="42,30 46,36 37,36" fill="#1e1b4b"/>
+                            <path d="M21 45Q32 52 43 45L40 48L36 46L32 49L28 46L24 48L21 45Z" fill="#1e1b4b"/>
+                          </svg>`,
+                    styles: [
+                        { name: 'کدو و بنفش', swatch: 'linear-gradient(135deg,#581c87,#f97316)', bg: 'linear-gradient(145deg,#1e0b36,#4c1d95,#ea580c)', c1: '#1e0b36', c2: '#ea580c', color: '#fff7ed', badgeBg: 'rgba(249,115,22,0.25)', badgeColor: '#fed7aa' },
+                        { name: 'تاریکی شب', swatch: 'linear-gradient(135deg,#09090b,#ea580c)', bg: 'linear-gradient(145deg,#09090b,#18181b,#431407)', c1: '#09090b', c2: '#431407', color: '#ffedd5', badgeBg: 'rgba(249,115,22,0.22)', badgeColor: '#fdba74' },
+                        { name: 'جادوی بنفش', swatch: 'linear-gradient(135deg,#3b0764,#a855f7)', bg: 'linear-gradient(145deg,#2e1065,#581c87,#7e22ce)', c1: '#2e1065', c2: '#7e22ce', color: '#faf5ff', badgeBg: 'rgba(216,180,254,0.22)', badgeColor: '#f3e8ff' }
+                    ],
+                    presets: [
+                        'هالووین مبارک! امیدوارم امشب پر از لحظات هیجان‌انگیز، خنده‌های بلند و شکلات‌های خوشمزه باشد. Trick or Treat! 🎃',
+                        'در جادویی‌ترین و مرموزترین شب سال، برایتان شبی پر از اتفاق‌های ترسناکِ دوست‌داشتنی و خاطرات ناب آرزو می‌کنم! 🦇✨',
+                        'امشب خفاش‌ها و کدو تنبل‌ها خبر آورده‌اند که یک شب فوق‌العاده در انتظار شماست. Happy Halloween! 👻',
+                        'جشن ارواح و فانوس‌ها مبارک! مراقب باشید امشب لبخند از روی صورتتان محو نشود. 🎃🌙',
+                        'اگر در خانه را زدند و گفتند شکلات یا شرارت، بدانید یک دوست با کلی انرژی خوب پشت در است! هالووین مبارک. 🍬',
+                        'در سایه‌ی ماه کامل و روشنایی فانوس‌ها، جادوی دوستی‌مان را جشن می‌گیریم. شب هالووین خوش بگذرد! 🌕🎃',
+                        'امشب هیچ جادویی قوی‌تر از لبخند تو نیست! هالووین پر از هیجان و شادی برایت آرزو دارم. 🧙‍♀️✨',
+                        'از کدو تنبل‌های خندان تا روح‌های بازیگوش، همه یک صدا می‌گویند: هالووین مبارک بهترین دوست! 👻🧡'
+                    ]
+                }
+            };
 
-        /* =====================================================
-           سیستم پخش موسیقی بی‌کلام با Web Audio API (کاملاً آفلاین)
-           ===================================================== */
-        let audioCtx = null;
-        let isMusicPlaying = false;
-        let musicTimer = null;
+            const CUSTOM_STORAGE_PREFIX = 'vpnclientpro3_custom_msgs_';
+            let currentHoliday = 'christmas';
+            let currentStyleIndex = 0;
+            let isEnvelopeOpen = false;
+            let audioCtx = null;
+            let isMusicPlaying = false;
+            let musicTimer = null;
+            let toastTimeout = null;
 
-        // فرکانس نت‌ها (Hz)
-        const N = {
-            C4: 261.63, D4: 293.66, E4: 329.63, F4: 349.23, G4: 392.00, A4: 440.00, B4: 493.88,
-            C5: 523.25, D5: 587.33, E5: 659.25, F5: 698.46, G5: 783.99, A5: 880.00,
-            Bb4: 466.16, Eb4: 311.13, Fsharp4: 369.99, Gsharp4: 415.30, R: 0
-        };
+            /* =====================================================
+               موسیقی بی‌کلام داخلی با Web Audio API
+               ===================================================== */
+            const N = {
+                C4: 261.63, D4: 293.66, E4: 329.63, F4: 349.23, G4: 392.00, A4: 440.00, B4: 493.88,
+                C5: 523.25, D5: 587.33, Gsharp4: 415.30
+            };
+            const MELODIES = {
+                christmas: {
+                    tempo: 360, wave: 'sine',
+                    notes: [
+                        [N.G4, 1.5], [N.A4, 0.5], [N.G4, 1], [N.E4, 2],
+                        [N.G4, 1.5], [N.A4, 0.5], [N.G4, 1], [N.E4, 2],
+                        [N.D5, 1.5], [N.D5, 0.5], [N.B4, 2],
+                        [N.C5, 1.5], [N.C5, 0.5], [N.G4, 2],
+                        [N.A4, 1.5], [N.A4, 0.5], [N.C5, 1], [N.B4, 0.5], [N.A4, 0.5],
+                        [N.G4, 1.5], [N.A4, 0.5], [N.G4, 1], [N.E4, 2]
+                    ]
+                },
+                nowruz: {
+                    tempo: 340, wave: 'triangle',
+                    notes: [
+                        [N.E4, 1], [N.G4, 1], [N.A4, 1], [N.B4, 1.5], [N.A4, 0.5],
+                        [N.G4, 1], [N.E4, 1], [N.D4, 2],
+                        [N.E4, 1], [N.G4, 1], [N.A4, 1], [N.C5, 1.5], [N.B4, 0.5],
+                        [N.A4, 1], [N.G4, 1], [N.E4, 2]
+                    ]
+                },
+                halloween: {
+                    tempo: 390, wave: 'sine',
+                    notes: [
+                        [N.E4, 1], [N.A4, 1], [N.C5, 1], [N.B4, 1],
+                        [N.A4, 1], [N.Gsharp4, 1], [N.A4, 2],
+                        [N.E4, 1], [N.F4, 1], [N.E4, 1], [N.D4, 1],
+                        [N.C4, 1.5], [N.E4, 0.5], [N.A4, 2]
+                    ]
+                }
+            };
 
-        // ملودی‌های ملایم و رمانتیک مخصوص هر مناسبت
-        const MELODIES = {
-            christmas: {
-                tempo: 360,
-                wave: 'sine',
-                notes: [
-                    // تم ملایم و موزیک‌باکس Silent Night / Jingle Bells
-                    [N.G4, 1.5], [N.A4, 0.5], [N.G4, 1], [N.E4, 2],
-                    [N.G4, 1.5], [N.A4, 0.5], [N.G4, 1], [N.E4, 2],
-                    [N.D5, 1.5], [N.D5, 0.5], [N.B4, 2],
-                    [N.C5, 1.5], [N.C5, 0.5], [N.G4, 2],
-                    [N.A4, 1.5], [N.A4, 0.5], [N.C5, 1], [N.B4, 0.5], [N.A4, 0.5],
-                    [N.G4, 1.5], [N.A4, 0.5], [N.G4, 1], [N.E4, 2]
-                ]
-            },
-            nowruz: {
-                tempo: 340,
-                wave: 'triangle',
-                notes: [
-                    // ملودی آرام و بهاری
-                    [N.E4, 1], [N.G4, 1], [N.A4, 1], [N.B4, 1.5], [N.A4, 0.5],
-                    [N.G4, 1], [N.E4, 1], [N.D4, 2],
-                    [N.E4, 1], [N.G4, 1], [N.A4, 1], [N.C5, 1.5], [N.B4, 0.5],
-                    [N.A4, 1], [N.G4, 1], [N.E4, 2]
-                ]
-            },
-            halloween: {
-                tempo: 390,
-                wave: 'sine',
-                notes: [
-                    // ملودی نرم و اسرارآمیز
-                    [N.E4, 1], [N.A4, 1], [N.C5, 1], [N.B4, 1],
-                    [N.A4, 1], [N.Gsharp4, 1], [N.A4, 2],
-                    [N.E4, 1], [N.F4, 1], [N.E4, 1], [N.D4, 1],
-                    [N.C4, 1.5], [N.E4, 0.5], [N.A4, 2]
-                ]
-            }
-        };
-
-        function ensureAudioCtx() {
-            if (!audioCtx) {
-                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-                if (AudioContextClass) {
-                    audioCtx = new AudioContextClass();
+            function ensureAudioCtx() {
+                if (!audioCtx) {
+                    const AC = window.AudioContext || window.webkitAudioContext;
+                    if (AC) audioCtx = new AC();
+                }
+                if (audioCtx && audioCtx.state === 'suspended') {
+                    audioCtx.resume().catch(() => {});
                 }
             }
-            if (audioCtx && audioCtx.state === 'suspended') {
-                audioCtx.resume().catch(() => {});
+
+            function playTone(freq, durationSec, waveType) {
+                if (!audioCtx || freq <= 0) return;
+                const now = audioCtx.currentTime;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = waveType || 'sine';
+                osc.frequency.setValueAtTime(freq, now);
+                gain.gain.setValueAtTime(0.0001, now);
+                gain.gain.linearRampToValueAtTime(0.11, now + 0.03);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + Math.max(0.18, durationSec * 0.95));
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start(now);
+                osc.stop(now + durationSec + 0.05);
             }
-        }
 
-        function playTone(freq, durationSec, waveType) {
-            if (!audioCtx || freq <= 0) return;
-            const now = audioCtx.currentTime;
-            const osc = audioCtx.createOscillator();
-            const gain = audioCtx.createGain();
-            osc.type = waveType || 'sine';
-            osc.frequency.setValueAtTime(freq, now);
-
-            // Envelope نرم شبیه موزیک‌باکس / پیانو ملایم
-            gain.gain.setValueAtTime(0.0001, now);
-            gain.gain.linearRampToValueAtTime(0.11, now + 0.03);
-            gain.gain.exponentialRampToValueAtTime(0.0001, now + Math.max(0.18, durationSec * 0.95));
-
-            osc.connect(gain);
-            gain.connect(audioCtx.destination);
-            osc.start(now);
-            osc.stop(now + durationSec + 0.05);
-        }
-
-        function startMusic() {
-            ensureAudioCtx();
-            if (!audioCtx) return;
-            stopMusic();
-            isMusicPlaying = true;
-            updateMusicButton();
-
-            const melody = MELODIES[currentHoliday];
-            let step = 0;
-
-            function scheduleNext() {
-                if (!isMusicPlaying) return;
-                const pair = melody.notes[step % melody.notes.length];
-                const freq = pair[0];
-                const beats = pair[1];
-                const durMs = beats * melody.tempo;
-                playTone(freq, durMs / 1000, melody.wave);
-                step++;
-                musicTimer = setTimeout(scheduleNext, durMs);
-            }
-            scheduleNext();
-        }
-
-        function stopMusic() {
-            isMusicPlaying = false;
-            if (musicTimer) {
-                clearTimeout(musicTimer);
-                musicTimer = null;
-            }
-            updateMusicButton();
-        }
-
-        function toggleMusic() {
-            if (isMusicPlaying) {
+            function startMusic() {
+                ensureAudioCtx();
+                if (!audioCtx) return;
                 stopMusic();
-                showToast('موسیقی متوقف شد', '🔇');
-            } else {
-                startMusic();
-                showToast('موسیقی بی‌کلام در حال پخش است', '🎵');
+                isMusicPlaying = true;
+                updateMusicButton();
+                const melody = MELODIES[currentHoliday];
+                let step = 0;
+                function scheduleNext() {
+                    if (!isMusicPlaying) return;
+                    const pair = melody.notes[step % melody.notes.length];
+                    const durMs = pair[1] * melody.tempo;
+                    playTone(pair[0], durMs / 1000, melody.wave);
+                    step++;
+                    musicTimer = setTimeout(scheduleNext, durMs);
+                }
+                scheduleNext();
             }
-        }
 
-        function updateMusicButton() {
-            const icon = document.getElementById('music-icon');
-            const text = document.getElementById('music-text');
-            if (isMusicPlaying) {
-                icon.textContent = '🔊';
-                text.textContent = 'قطع موسیقی';
-            } else {
-                icon.textContent = '🎵';
-                text.textContent = 'پخش موسیقی';
+            function stopMusic() {
+                isMusicPlaying = false;
+                if (musicTimer) {
+                    clearTimeout(musicTimer);
+                    musicTimer = null;
+                }
+                updateMusicButton();
             }
-        }
 
-        /* =====================================================
-           انیمیشن ذرات پس‌زمینه و انفجار جشن روی کانواس
-           ===================================================== */
-        const canvas = document.getElementById('bg-canvas');
-        const ctx = canvas.getContext('2d');
-        let bgParticles = [];
-        let burstParticles = [];
+            function toggleMusic() {
+                if (isMusicPlaying) {
+                    stopMusic();
+                    showToast('موسیقی متوقف شد', '🔇');
+                } else {
+                    startMusic();
+                    showToast('موسیقی بی‌کلام در حال پخش است', '🎵');
+                }
+            }
 
-        function resizeCanvas() {
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
-        }
-        window.addEventListener('resize', resizeCanvas);
-        resizeCanvas();
+            function updateMusicButton() {
+                document.getElementById('music-icon').textContent = isMusicPlaying ? '🔊' : '🎵';
+                document.getElementById('music-text').textContent = isMusicPlaying ? 'قطع موسیقی' : 'پخش موسیقی';
+            }
 
-        function initBgParticles() {
-            const emojis = HOLIDAYS[currentHoliday].particles;
-            const count = window.innerWidth < 640 ? 18 : 28;
-            bgParticles = Array.from({ length: count }, () => ({
-                x: Math.random() * canvas.width,
-                y: Math.random() * canvas.height,
-                size: Math.random() * 14 + 14,
-                speedY: Math.random() * 0.9 + 0.4,
-                speedX: Math.random() * 0.6 - 0.3,
-                angle: Math.random() * Math.PI * 2,
-                spin: (Math.random() - 0.5) * 0.02,
-                emoji: emojis[Math.floor(Math.random() * emojis.length)],
-                opacity: Math.random() * 0.45 + 0.3
-            }));
-        }
+            /* =====================================================
+               کانواس ذرات پس‌زمینه و انفجار جشن
+               ===================================================== */
+            const canvas = document.getElementById('bg-canvas');
+            const ctx = canvas.getContext('2d');
+            let bgParticles = [];
+            let burstParticles = [];
 
-        function triggerBurst() {
-            const rect = document.getElementById('envelope').getBoundingClientRect();
-            const originX = rect.left + rect.width / 2;
-            const originY = rect.top + rect.height / 3;
-            const colors = HOLIDAYS[currentHoliday].burstColors;
-            for (let i = 0; i < 45; i++) {
-                const angle = Math.random() * Math.PI * 2;
-                const speed = Math.random() * 6 + 2.5;
-                burstParticles.push({
-                    x: originX,
-                    y: originY,
-                    vx: Math.cos(angle) * speed,
-                    vy: Math.sin(angle) * speed - 3.5,
-                    size: Math.random() * 7 + 4,
-                    color: colors[Math.floor(Math.random() * colors.length)],
-                    life: 1,
-                    decay: Math.random() * 0.015 + 0.012
+            function resizeCanvas() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+            window.addEventListener('resize', resizeCanvas);
+            resizeCanvas();
+
+            function initBgParticles() {
+                const emojis = HOLIDAYS[currentHoliday].particles;
+                const count = window.innerWidth < 640 ? 18 : 28;
+                bgParticles = Array.from({ length: count }, () => ({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    size: Math.random() * 14 + 14,
+                    speedY: Math.random() * 0.9 + 0.4,
+                    speedX: Math.random() * 0.6 - 0.3,
+                    angle: Math.random() * Math.PI * 2,
+                    spin: (Math.random() - 0.5) * 0.02,
+                    emoji: emojis[Math.floor(Math.random() * emojis.length)],
+                    opacity: Math.random() * 0.45 + 0.3
+                }));
+            }
+
+            function triggerBurst() {
+                const rect = document.getElementById('envelope').getBoundingClientRect();
+                const ox = rect.left + rect.width / 2;
+                const oy = rect.top + rect.height / 3;
+                const colors = HOLIDAYS[currentHoliday].burstColors;
+                for (let i = 0; i < 48; i++) {
+                    const angle = Math.random() * Math.PI * 2;
+                    const speed = Math.random() * 6 + 2.5;
+                    burstParticles.push({
+                        x: ox, y: oy,
+                        vx: Math.cos(angle) * speed,
+                        vy: Math.sin(angle) * speed - 3.5,
+                        size: Math.random() * 7 + 4,
+                        color: colors[Math.floor(Math.random() * colors.length)],
+                        life: 1,
+                        decay: Math.random() * 0.015 + 0.012
+                    });
+                }
+            }
+
+            function animateCanvas() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                bgParticles.forEach(p => {
+                    p.y += p.speedY;
+                    p.x += p.speedX;
+                    p.angle += p.spin;
+                    if (p.y > canvas.height + 30) {
+                        p.y = -30;
+                        p.x = Math.random() * canvas.width;
+                    }
+                    ctx.save();
+                    ctx.globalAlpha = p.opacity;
+                    ctx.translate(p.x, p.y);
+                    ctx.rotate(p.angle);
+                    ctx.font = `${p.size}px sans-serif`;
+                    ctx.textAlign = 'center';
+                    ctx.textBaseline = 'middle';
+                    ctx.fillText(p.emoji, 0, 0);
+                    ctx.restore();
+                });
+
+                for (let i = burstParticles.length - 1; i >= 0; i--) {
+                    const b = burstParticles[i];
+                    b.x += b.vx;
+                    b.y += b.vy;
+                    b.vy += 0.14;
+                    b.life -= b.decay;
+                    if (b.life <= 0) {
+                        burstParticles.splice(i, 1);
+                        continue;
+                    }
+                    ctx.save();
+                    ctx.globalAlpha = b.life;
+                    ctx.fillStyle = b.color;
+                    ctx.beginPath();
+                    ctx.arc(b.x, b.y, b.size * b.life, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.restore();
+                }
+                requestAnimationFrame(animateCanvas);
+            }
+
+            /* =====================================================
+               کنترل پاکت سه‌بعدی
+               ===================================================== */
+            function setEnvelopeOpen(open) {
+                isEnvelopeOpen = open;
+                const env = document.getElementById('envelope');
+                const stage = document.getElementById('envelope-stage');
+                const prompt = document.getElementById('tap-prompt');
+                const toggleText = document.getElementById('btn-toggle-text');
+                const toggleIcon = document.getElementById('btn-toggle-icon');
+
+                if (open) {
+                    env.classList.add('open');
+                    stage.classList.add('is-open');
+                    prompt.style.opacity = '0';
+                    prompt.style.pointerEvents = 'none';
+                    toggleText.textContent = 'بستن نامه';
+                    toggleIcon.textContent = '✉️';
+                    setTimeout(triggerBurst, 260);
+                    startMusic();
+                } else {
+                    env.classList.remove('open');
+                    stage.classList.remove('is-open');
+                    prompt.style.opacity = '0.95';
+                    prompt.style.pointerEvents = 'auto';
+                    toggleText.textContent = 'باز کردن نامه';
+                    toggleIcon.textContent = '💌';
+                    stopMusic();
+                }
+            }
+
+            /* =====================================================
+               مدیریت مناسبت و پنل شخصی‌سازی
+               ===================================================== */
+            function switchHoliday(key, preserveInputs = false) {
+                if (!HOLIDAYS[key]) key = 'christmas';
+                currentHoliday = key;
+                currentStyleIndex = 0;
+                const data = HOLIDAYS[key];
+
+                document.body.className = `theme-${key} antialiased`;
+
+                ['christmas', 'nowruz', 'halloween'].forEach(k => {
+                    const tab = document.getElementById(`tab-${k}`);
+                    tab.className = k === key
+                        ? data.activeTabClass
+                        : 'px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 opacity-80 hover:opacity-100';
+                });
+
+                document.getElementById('current-holiday-badge').textContent = data.label;
+                document.getElementById('btn-toggle-envelope').className = data.toggleBtnClass;
+                document.getElementById('seal-emoji').textContent = data.sealEmoji;
+                document.getElementById('card-title').textContent = data.title;
+                document.getElementById('card-subtitle').textContent = data.subtitle;
+                document.getElementById('card-badge').textContent = data.badge;
+                document.getElementById('card-icon').innerHTML = data.svg;
+                document.getElementById('preset-count').textContent = data.presets.length;
+
+                if (!preserveInputs) {
+                    document.getElementById('input-recipient').value = data.defaultRecipient;
+                    document.getElementById('input-sender').value = data.defaultSender;
+                    document.getElementById('input-message').value = data.presets[0];
+                }
+
+                // رندر طرح‌های رنگی کارت
+                const styleContainer = document.getElementById('style-selector');
+                styleContainer.innerHTML = '';
+                data.styles.forEach((st, i) => {
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.id = `style-btn-${i}`;
+                    btn.className = `p-2 rounded-xl border-2 transition-all flex flex-col items-center gap-1 text-[11px] font-bold ${i === currentStyleIndex ? 'border-amber-300 scale-[1.03]' : 'border-transparent opacity-75'}`;
+                    btn.innerHTML = `<span class="w-full h-5 rounded-md" style="background:${st.swatch}"></span><span>${st.name}</span>`;
+                    btn.addEventListener('click', () => selectStyle(i));
+                    styleContainer.appendChild(btn);
+                });
+
+                // رندر متن‌های آماده
+                const presetsEl = document.getElementById('presets-container');
+                presetsEl.innerHTML = '';
+                data.presets.forEach((msg, idx) => {
+                    const b = document.createElement('button');
+                    b.type = 'button';
+                    b.className = 'text-right text-xs p-2.5 rounded-xl border border-white/15 bg-black/20 hover:bg-black/35 transition-all leading-relaxed';
+                    b.textContent = `${idx + 1}. ${msg}`;
+                    b.addEventListener('click', () => {
+                        document.getElementById('input-message').value = msg;
+                        updatePreview();
+                        updateCharCount();
+                        showToast('متن تبریک روی کارت قرار گرفت!', '✨');
+                    });
+                    presetsEl.appendChild(b);
+                });
+
+                applyCardStyle();
+                updatePreview();
+                updateCharCount();
+                renderSavedMessages();
+                initBgParticles();
+
+                if (isMusicPlaying) startMusic();
+            }
+
+            function selectStyle(i) {
+                currentStyleIndex = i;
+                HOLIDAYS[currentHoliday].styles.forEach((_, idx) => {
+                    const btn = document.getElementById(`style-btn-${idx}`);
+                    if (btn) {
+                        btn.className = `p-2 rounded-xl border-2 transition-all flex flex-col items-center gap-1 text-[11px] font-bold ${idx === i ? 'border-amber-300 scale-[1.03]' : 'border-transparent opacity-75'}`;
+                    }
+                });
+                applyCardStyle();
+            }
+
+            function applyCardStyle() {
+                const st = HOLIDAYS[currentHoliday].styles[currentStyleIndex] || HOLIDAYS[currentHoliday].styles[0];
+                const card = document.getElementById('postcard-capture');
+                const badge = document.getElementById('card-badge');
+                card.style.background = st.bg;
+                card.style.color = st.color;
+                badge.style.background = st.badgeBg;
+                badge.style.color = st.badgeColor;
+            }
+
+            function updatePreview() {
+                const data = HOLIDAYS[currentHoliday];
+                const rec = document.getElementById('input-recipient').value.trim();
+                const snd = document.getElementById('input-sender').value.trim();
+                const msg = document.getElementById('input-message').value.trim();
+                document.getElementById('preview-recipient').textContent = rec || data.defaultRecipient;
+                document.getElementById('preview-sender').textContent = snd || data.defaultSender;
+                document.getElementById('preview-message').textContent = msg || data.presets[0];
+            }
+
+            function updateCharCount() {
+                const len = document.getElementById('input-message').value.length;
+                document.getElementById('char-count').textContent = `${len} کاراکتر`;
+            }
+
+            function pickRandomPreset() {
+                const list = HOLIDAYS[currentHoliday].presets;
+                const current = document.getElementById('input-message').value.trim();
+                const candidates = list.filter(m => m !== current);
+                const pool = candidates.length > 0 ? candidates : list;
+                const chosen = pool[Math.floor(Math.random() * pool.length)];
+                const ta = document.getElementById('input-message');
+                ta.value = chosen;
+                updatePreview();
+                updateCharCount();
+                showToast('یک متن تصادفی جدید انتخاب شد!', '🎲');
+            }
+
+            /* =====================================================
+               ذخیره‌سازی متن دلخواه در localStorage به تفکیک مناسبت
+               ===================================================== */
+            function getSavedMessages() {
+                try {
+                    const raw = localStorage.getItem(CUSTOM_STORAGE_PREFIX + currentHoliday);
+                    const parsed = raw ? JSON.parse(raw) : [];
+                    return Array.isArray(parsed) ? parsed : [];
+                } catch (e) {
+                    return [];
+                }
+            }
+
+            function setSavedMessages(list) {
+                try {
+                    localStorage.setItem(CUSTOM_STORAGE_PREFIX + currentHoliday, JSON.stringify(list));
+                } catch (e) {
+                    showToast('خطا در ذخیره‌سازی در مرورگر', '⚠️');
+                }
+            }
+
+            function saveCustomMessage() {
+                const text = document.getElementById('input-message').value.trim();
+                if (!text) {
+                    showToast('لطفاً ابتدا متنی بنویسید!', '⚠️');
+                    return;
+                }
+                const list = getSavedMessages();
+                if (list.includes(text)) {
+                    showToast('این متن قبلاً ذخیره شده است', 'ℹ️');
+                    return;
+                }
+                list.unshift(text);
+                setSavedMessages(list);
+                renderSavedMessages();
+                showToast('متن دلخواه در لیست شما ذخیره شد!', '💾');
+            }
+
+            function clearCustomMessage() {
+                const ta = document.getElementById('input-message');
+                ta.value = '';
+                ta.focus();
+                updatePreview();
+                updateCharCount();
+                showToast('کادر متن پاک شد', '🗑️');
+            }
+
+            function renderSavedMessages() {
+                const container = document.getElementById('saved-messages-container');
+                const list = getSavedMessages();
+                document.getElementById('saved-count').textContent = list.length;
+                container.innerHTML = '';
+
+                if (list.length === 0) {
+                    container.innerHTML = '<div class="text-[11px] opacity-65 py-2.5 text-center border border-dashed border-white/20 rounded-xl">هنوز متن دلخواهی برای این مناسبت ذخیره نکرده‌اید.</div>';
+                    return;
+                }
+
+                list.forEach((msg, idx) => {
+                    const row = document.createElement('div');
+                    row.className = 'flex items-start justify-between gap-2 p-2.5 rounded-xl border border-white/15 bg-black/20 hover:bg-black/30 transition-all';
+
+                    const applyBtn = document.createElement('button');
+                    applyBtn.type = 'button';
+                    applyBtn.className = 'text-right text-xs leading-relaxed flex-1';
+                    applyBtn.textContent = msg;
+                    applyBtn.addEventListener('click', () => {
+                        document.getElementById('input-message').value = msg;
+                        updatePreview();
+                        updateCharCount();
+                        showToast('متن ذخیره‌شده روی کارت قرار گرفت!', '✨');
+                    });
+
+                    const delBtn = document.createElement('button');
+                    delBtn.type = 'button';
+                    delBtn.title = 'حذف این متن';
+                    delBtn.className = 'shrink-0 w-7 h-7 rounded-lg bg-rose-500/25 hover:bg-rose-600 text-white font-bold text-sm flex items-center justify-center transition-all';
+                    delBtn.textContent = '×';
+                    delBtn.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        const updated = getSavedMessages();
+                        updated.splice(idx, 1);
+                        setSavedMessages(updated);
+                        renderSavedMessages();
+                        showToast('متن از لیست حذف شد', '❌');
+                    });
+
+                    row.appendChild(applyBtn);
+                    row.appendChild(delBtn);
+                    container.appendChild(row);
                 });
             }
-        }
 
-        function animateCanvas() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-            bgParticles.forEach(p => {
-                p.y += p.speedY;
-                p.x += p.speedX;
-                p.angle += p.spin;
-                if (p.y > canvas.height + 30) {
-                    p.y = -30;
-                    p.x = Math.random() * canvas.width;
-                }
-                ctx.save();
-                ctx.globalAlpha = p.opacity;
-                ctx.translate(p.x, p.y);
-                ctx.rotate(p.angle);
-                ctx.font = `${p.size}px sans-serif`;
-                ctx.textAlign = 'center';
-                ctx.textBaseline = 'middle';
-                ctx.fillText(p.emoji, 0, 0);
-                ctx.restore();
-            });
-
-            for (let i = burstParticles.length - 1; i >= 0; i--) {
-                const b = burstParticles[i];
-                b.x += b.vx;
-                b.y += b.vy;
-                b.vy += 0.14;
-                b.life -= b.decay;
-                if (b.life <= 0) {
-                    burstParticles.splice(i, 1);
-                    continue;
-                }
-                ctx.save();
-                ctx.globalAlpha = b.life;
-                ctx.fillStyle = b.color;
-                ctx.beginPath();
-                ctx.arc(b.x, b.y, b.size * b.life, 0, Math.PI * 2);
-                ctx.fill();
-                ctx.restore();
+            /* =====================================================
+               تولید و دانلود کارت پستال PNG با Canvas خالص (1080x1350)
+               ===================================================== */
+            function wrapRtlText(context, text, x, y, maxWidth, lineHeight) {
+                const paragraphs = text.split('\n');
+                let currentY = y;
+                paragraphs.forEach(para => {
+                    const words = para.split(' ');
+                    let line = '';
+                    for (let n = 0; n < words.length; n++) {
+                        const testLine = line ? line + ' ' + words[n] : words[n];
+                        if (context.measureText(testLine).width > maxWidth && line) {
+                            context.fillText(line, x, currentY);
+                            currentY += lineHeight;
+                            line = words[n];
+                        } else {
+                            line = testLine;
+                        }
+                    }
+                    if (line) {
+                        context.fillText(line, x, currentY);
+                        currentY += lineHeight;
+                    }
+                });
+                return currentY;
             }
 
-            requestAnimationFrame(animateCanvas);
-        }
+            function downloadCardPng() {
+                try {
+                    const data = HOLIDAYS[currentHoliday];
+                    const st = data.styles[currentStyleIndex] || data.styles[0];
+                    const rec = document.getElementById('input-recipient').value.trim() || data.defaultRecipient;
+                    const snd = document.getElementById('input-sender').value.trim() || data.defaultSender;
+                    const msg = document.getElementById('input-message').value.trim() || data.presets[0];
 
-        /* =====================================================
-           کنترل پاکت نامه سه‌بعدی
-           ===================================================== */
-        function handleEnvelopeClick() {
-            if (!isEnvelopeOpen) {
-                setEnvelopeOpen(true);
-            }
-        }
+                    const w = 1080;
+                    const h = 1350;
+                    const c = document.createElement('canvas');
+                    c.width = w;
+                    c.height = h;
+                    const g = c.getContext('2d');
 
-        function toggleEnvelope() {
-            setEnvelopeOpen(!isEnvelopeOpen);
-        }
+                    const grad = g.createLinearGradient(0, 0, w, h);
+                    grad.addColorStop(0, st.c1);
+                    grad.addColorStop(1, st.c2);
+                    g.fillStyle = grad;
+                    g.fillRect(0, 0, w, h);
 
-        function setEnvelopeOpen(open) {
-            isEnvelopeOpen = open;
-            const env = document.getElementById('envelope');
-            const stage = document.getElementById('envelope-stage');
-            const prompt = document.getElementById('tap-prompt');
-            const toggleText = document.getElementById('btn-toggle-text');
-            const toggleIcon = document.getElementById('btn-toggle-icon');
+                    g.strokeStyle = st.color;
+                    g.globalAlpha = 0.55;
+                    g.lineWidth = 4;
+                    g.setLineDash([16, 12]);
+                    g.strokeRect(56, 56, w - 112, h - 112);
+                    g.setLineDash([]);
+                    g.globalAlpha = 1;
 
-            if (open) {
-                env.classList.add('open');
-                stage.classList.add('is-open');
-                prompt.style.opacity = '0';
-                prompt.style.pointerEvents = 'none';
-                toggleText.textContent = 'بستن نامه';
-                toggleIcon.textContent = '✉️';
-                setTimeout(triggerBurst, 260);
-                startMusic();
-            } else {
-                env.classList.remove('open');
-                stage.classList.remove('is-open');
-                prompt.style.opacity = '0.95';
-                prompt.style.pointerEvents = 'auto';
-                toggleText.textContent = 'باز کردن نامه';
-                toggleIcon.textContent = '💌';
-                stopMusic();
-            }
-        }
+                    g.textAlign = 'center';
+                    g.direction = 'rtl';
+                    g.fillStyle = st.color;
 
-        /* =====================================================
-           تغییر مناسبت و رندر پنل شخصی‌سازی
-           ===================================================== */
-        function switchHoliday(key) {
-            currentHoliday = key;
-            currentStyleIndex = 0;
-            const data = HOLIDAYS[key];
+                    g.font = 'bold 34px Vazirmatn, Tahoma, sans-serif';
+                    g.fillText(data.badge, w / 2, 165);
 
-            document.body.className = `theme-${key} antialiased`;
+                    g.font = '96px sans-serif';
+                    g.fillText(data.sealEmoji, w / 2, 290);
 
-            ['nowruz', 'christmas', 'halloween'].forEach(k => {
-                const tab = document.getElementById(`tab-${k}`);
-                tab.className = 'px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 opacity-80 hover:opacity-100';
-            });
-            const activeTab = document.getElementById(`tab-${key}`);
-            if (key === 'nowruz') activeTab.className = 'px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 bg-teal-600 text-white shadow-lg';
-            if (key === 'christmas') activeTab.className = 'px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 bg-red-600 text-white shadow-lg';
-            if (key === 'halloween') activeTab.className = 'px-5 py-2.5 rounded-xl font-extrabold text-sm transition-all flex items-center gap-2 bg-orange-500 text-white shadow-lg';
+                    g.font = '900 62px Vazirmatn, Tahoma, sans-serif';
+                    g.fillText(data.title, w / 2, 410);
 
-            document.getElementById('current-holiday-badge').textContent = data.label;
-            document.getElementById('btn-toggle-envelope').className = data.toggleBtnClass;
-            document.getElementById('seal-emoji').textContent = data.sealEmoji;
-            document.getElementById('card-title').textContent = data.title;
-            document.getElementById('card-subtitle').textContent = data.subtitle;
-            document.getElementById('card-badge').textContent = data.badge;
-            document.getElementById('card-icon').innerHTML = data.svg;
-            document.getElementById('input-recipient').value = data.defaultRecipient;
-            document.getElementById('input-sender').value = data.defaultSender;
-            document.getElementById('input-message').value = data.presets[0];
-            document.getElementById('preset-count').textContent = data.presets.length;
+                    g.globalAlpha = 0.85;
+                    g.font = '500 32px Vazirmatn, Tahoma, sans-serif';
+                    g.fillText(data.subtitle, w / 2, 470);
+                    g.globalAlpha = 1;
 
-            // دکمه‌های طرح رنگی کارت
-            const styleContainer = document.getElementById('style-selector');
-            styleContainer.innerHTML = '';
-            data.styles.forEach((st, i) => {
-                const btn = document.createElement('button');
-                btn.type = 'button';
-                btn.id = `style-btn-${i}`;
-                btn.onclick = () => selectStyle(i);
-                btn.className = `p-2 rounded-xl border-2 transition-all flex flex-col items-center gap-1 text-[11px] font-bold ${i === 0 ? 'border-current scale-[1.03]' : 'border-transparent opacity-75'}`;
-                btn.innerHTML = `<span class="w-full h-5 rounded-md" style="background:${st.swatch}"></span><span>${st.name}</span>`;
-                styleContainer.appendChild(btn);
-            });
+                    g.font = 'bold 38px Vazirmatn, Tahoma, sans-serif';
+                    g.fillText(`تقدیم به: ${rec}`, w / 2, 575);
 
-            // لیست دکمه‌ای متن‌های آماده
-            const presetsEl = document.getElementById('presets-container');
-            presetsEl.innerHTML = '';
-            data.presets.forEach((msg, idx) => {
-                const b = document.createElement('button');
-                b.type = 'button';
-                b.className = 'text-right text-xs p-2.5 rounded-xl border border-current/15 bg-black/5 hover:bg-black/15 transition-all leading-relaxed';
-                b.textContent = `${idx + 1}. ${msg}`;
-                b.onclick = () => {
-                    document.getElementById('input-message').value = msg;
-                    updatePreview();
-                    showToast('متن تبریک روی کارت قرار گرفت!', '✨');
-                };
-                presetsEl.appendChild(b);
-            });
+                    g.font = '500 35px Vazirmatn, Tahoma, sans-serif';
+                    const endY = wrapRtlText(g, msg, w / 2, 680, w - 210, 64);
 
-            applyCardStyle();
-            updatePreview();
-            initBgParticles();
+                    const lineY = Math.max(endY + 70, 1110);
+                    g.globalAlpha = 0.35;
+                    g.beginPath();
+                    g.moveTo(120, lineY);
+                    g.lineTo(w - 120, lineY);
+                    g.stroke();
+                    g.globalAlpha = 1;
 
-            if (isMusicPlaying) {
-                startMusic();
-            }
-        }
+                    g.font = 'bold 32px Vazirmatn, Tahoma, sans-serif';
+                    g.textAlign = 'right';
+                    g.fillText(`از طرف: ${snd}`, w - 120, lineY + 75);
 
-        function pickRandomPreset() {
-            const list = HOLIDAYS[currentHoliday].presets;
-            const current = document.getElementById('input-message').value.trim();
-            let candidates = list.filter(m => m !== current);
-            if (!candidates.length) candidates = list;
-            const chosen = candidates[Math.floor(Math.random() * candidates.length)];
-            document.getElementById('input-message').value = chosen;
-            updatePreview();
-            showToast('یک متن تصادفی انتخاب شد!', '🎲');
-        }
+                    g.direction = 'ltr';
+                    g.textAlign = 'left';
+                    g.fillText('@vpnclientpro3', 120, lineY + 75);
 
-        function selectStyle(i) {
-            currentStyleIndex = i;
-            HOLIDAYS[currentHoliday].styles.forEach((_, idx) => {
-                const btn = document.getElementById(`style-btn-${idx}`);
-                if (btn) {
-                    btn.className = `p-2 rounded-xl border-2 transition-all flex flex-col items-center gap-1 text-[11px] font-bold ${idx === i ? 'border-current scale-[1.03]' : 'border-transparent opacity-75'}`;
-                }
-            });
-            applyCardStyle();
-        }
-
-        function applyCardStyle() {
-            const st = HOLIDAYS[currentHoliday].styles[currentStyleIndex];
-            const card = document.getElementById('postcard-capture');
-            const badge = document.getElementById('card-badge');
-            card.style.background = st.bg;
-            card.style.color = st.color;
-            badge.style.background = st.badgeBg;
-            badge.style.color = st.badgeColor;
-        }
-
-        function updatePreview() {
-            const data = HOLIDAYS[currentHoliday];
-            const rec = document.getElementById('input-recipient').value.trim();
-            const snd = document.getElementById('input-sender').value.trim();
-            const msg = document.getElementById('input-message').value.trim();
-            document.getElementById('preview-recipient').textContent = rec || data.defaultRecipient;
-            document.getElementById('preview-sender').textContent = snd || data.defaultSender;
-            document.getElementById('preview-message').textContent = msg || data.presets[0];
-        }
-
-        function toggleCustomizePanel() {
-            const panel = document.getElementById('customize-panel');
-            const chevron = document.getElementById('chevron-icon');
-            if (panel.classList.contains('collapsed')) {
-                panel.classList.remove('collapsed');
-                panel.classList.add('expanded');
-                chevron.classList.add('rotate-180');
-            } else {
-                panel.classList.remove('expanded');
-                panel.classList.add('collapsed');
-                chevron.classList.remove('rotate-180');
-            }
-        }
-
-        /* =====================================================
-           تولید و دانلود کارت پستال PNG با Canvas خالص (بدون html2canvas)
-           ===================================================== */
-        function wrapRtlText(context, text, x, y, maxWidth, lineHeight) {
-            const words = text.split(' ');
-            let line = '';
-            const lines = [];
-            for (let n = 0; n < words.length; n++) {
-                const testLine = line ? line + ' ' + words[n] : words[n];
-                if (context.measureText(testLine).width > maxWidth && line) {
-                    lines.push(line);
-                    line = words[n];
-                } else {
-                    line = testLine;
+                    const a = document.createElement('a');
+                    a.download = `postcard-${currentHoliday}-vpnclientpro3.png`;
+                    a.href = c.toDataURL('image/png');
+                    a.click();
+                    showToast('تصویر کارت پستال (PNG) دانلود شد!', '🎉');
+                } catch (err) {
+                    showToast('خطا در ساخت تصویر کارت', '⚠️');
                 }
             }
-            if (line) lines.push(line);
-            let currentY = y;
-            lines.forEach(l => {
-                context.fillText(l, x, currentY);
-                currentY += lineHeight;
-            });
-            return currentY;
-        }
 
-        function downloadCardPng() {
-            try {
+            /* =====================================================
+               ساخت و خواندن لینک اشتراک تصادفی (سازگار با GitHub Pages)
+               ===================================================== */
+            function utf8ToBase64(str) {
+                const bytes = new TextEncoder().encode(str);
+                let binary = '';
+                for (let i = 0; i < bytes.length; i++) {
+                    binary += String.fromCharCode(bytes[i]);
+                }
+                return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+            }
+
+            function base64ToUtf8(b64) {
+                const padded = b64.replace(/-/g, '+').replace(/_/g, '/');
+                const padLen = (4 - (padded.length % 4)) % 4;
+                const binary = atob(padded + '='.repeat(padLen));
+                const bytes = new Uint8Array(binary.length);
+                for (let i = 0; i < binary.length; i++) {
+                    bytes[i] = binary.charCodeAt(i);
+                }
+                return new TextDecoder().decode(bytes);
+            }
+
+            function randomShortId(len = 6) {
+                const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789';
+                let out = '';
+                for (let i = 0; i < len; i++) {
+                    out += chars.charAt(Math.floor(Math.random() * chars.length));
+                }
+                return out;
+            }
+
+            function buildShareLink() {
                 const data = HOLIDAYS[currentHoliday];
-                const st = data.styles[currentStyleIndex];
-                const rec = document.getElementById('input-recipient').value.trim() || data.defaultRecipient;
-                const snd = document.getElementById('input-sender').value.trim() || data.defaultSender;
-                const msg = document.getElementById('input-message').value.trim() || data.presets[0];
+                const payload = {
+                    h: currentHoliday,
+                    s: currentStyleIndex,
+                    r: document.getElementById('input-recipient').value.trim() || data.defaultRecipient,
+                    f: document.getElementById('input-sender').value.trim() || data.defaultSender,
+                    m: document.getElementById('input-message').value.trim() || data.presets[0]
+                };
+                const encoded = utf8ToBase64(JSON.stringify(payload));
+                const id = randomShortId(6);
+                const baseUrl = window.location.href.split('?')[0].split('#')[0];
+                const shareUrl = `${baseUrl}?id=${id}&card=${encoded}`;
 
-                const w = 1080;
-                const h = 1350;
-                const c = document.createElement('canvas');
-                c.width = w;
-                c.height = h;
-                const g = c.getContext('2d');
+                document.getElementById('share-url-input').value = shareUrl;
+                document.getElementById('share-box').classList.remove('hidden');
 
-                // پس‌زمینه گرادیان
-                const grad = g.createLinearGradient(0, 0, w, h);
-                grad.addColorStop(0, st.c1);
-                grad.addColorStop(1, st.c2);
-                g.fillStyle = grad;
-                g.fillRect(0, 0, w, h);
+                const inviteText = `💌 یک نامه ویژه ${data.label} برای شما ارسال شده است!\nروی لینک زیر بزنید تا باز شود:\n${shareUrl}\n\n🆔 @vpnclientpro3`;
+                document.getElementById('link-telegram').href = `https://t.me/share/url?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(`💌 یک نامه ویژه ${data.label} برای شما رسید!`)}`;
+                document.getElementById('link-whatsapp').href = `https://wa.me/?text=${encodeURIComponent(inviteText)}`;
 
-                // قاب داخلی خط‌چین
-                g.strokeStyle = st.color;
-                g.globalAlpha = 0.55;
-                g.lineWidth = 4;
-                g.setLineDash([16, 12]);
-                g.strokeRect(56, 56, w - 112, h - 112);
-                g.setLineDash([]);
-                g.globalAlpha = 1;
-
-                // تنظیمات متن راست‌به‌چپ
-                g.textAlign = 'center';
-                g.direction = 'rtl';
-                g.fillStyle = st.color;
-
-                // بج مناسبت
-                g.font = 'bold 34px Vazirmatn, Tahoma, sans-serif';
-                g.fillText(data.badge, w / 2, 165);
-
-                // ایموجی بزرگ
-                g.font = '96px sans-serif';
-                g.fillText(data.sealEmoji, w / 2, 290);
-
-                // تیتر
-                g.font = '900 62px Vazirmatn, Tahoma, sans-serif';
-                g.fillText(data.title, w / 2, 410);
-
-                // زیرتیتر
-                g.globalAlpha = 0.85;
-                g.font = '500 32px Vazirmatn, Tahoma, sans-serif';
-                g.fillText(data.subtitle, w / 2, 470);
-                g.globalAlpha = 1;
-
-                // نام گیرنده
-                g.font = 'bold 38px Vazirmatn, Tahoma, sans-serif';
-                g.fillText(`تقدیم به: ${rec}`, w / 2, 575);
-
-                // متن پیام (چندخطی)
-                g.font = '500 36px Vazirmatn, Tahoma, sans-serif';
-                const endY = wrapRtlText(g, msg, w / 2, 680, w - 210, 66);
-
-                // خط جداکننده
-                const lineY = Math.max(endY + 70, 1110);
-                g.globalAlpha = 0.35;
-                g.beginPath();
-                g.moveTo(120, lineY);
-                g.lineTo(w - 120, lineY);
-                g.stroke();
-                g.globalAlpha = 1;
-
-                // نام فرستنده و آیدی کانال
-                g.font = 'bold 32px Vazirmatn, Tahoma, sans-serif';
-                g.textAlign = 'right';
-                g.fillText(`از طرف: ${snd}`, w - 120, lineY + 75);
-
-                g.direction = 'ltr';
-                g.textAlign = 'left';
-                g.fillText('@vpnclientpro3', 120, lineY + 75);
-
-                // دانلود فایل
-                const a = document.createElement('a');
-                a.download = `postcard-${currentHoliday}-vpnclientpro3.png`;
-                a.href = c.toDataURL('image/png');
-                a.click();
-                showToast('کارت پستال PNG با موفقیت دانلود شد!', '🎉');
-            } catch (err) {
-                showToast('خطا در ساخت تصویر کارت', '⚠️');
+                fallbackCopy(shareUrl);
+                showToast('لینک اشتراک تصادفی ساخته و کپی شد!', '🔗');
             }
-        }
 
-        /* =====================================================
-           ابزارهای کمکی (کپی و Toast)
-           ===================================================== */
-        let toastTimeout;
-        function showToast(text, icon = '✅') {
-            const toast = document.getElementById('toast');
-            document.getElementById('toast-text').textContent = text;
-            document.getElementById('toast-icon').textContent = icon;
-            toast.classList.add('show');
-            clearTimeout(toastTimeout);
-            toastTimeout = setTimeout(() => toast.classList.remove('show'), 2500);
-        }
+            function checkIncomingSharedCard() {
+                const params = new URLSearchParams(window.location.search);
+                const encoded = params.get('card');
+                if (!encoded) return false;
 
-        function fallbackCopy(text) {
-            const ta = document.createElement('textarea');
-            ta.value = text;
-            ta.style.position = 'fixed';
-            ta.style.opacity = '0';
-            document.body.appendChild(ta);
-            ta.select();
-            try { document.execCommand('copy'); } catch (e) {}
-            document.body.removeChild(ta);
-        }
+                try {
+                    const payload = JSON.parse(base64ToUtf8(encoded));
+                    const holidayKey = HOLIDAYS[payload.h] ? payload.h : 'christmas';
 
-        function copyChannelId() {
-            fallbackCopy('@vpnclientpro3');
-            showToast('آیدی @vpnclientpro3 کپی شد!', '📋');
-        }
+                    switchHoliday(holidayKey, true);
+                    if (typeof payload.s === 'number' && HOLIDAYS[holidayKey].styles[payload.s]) {
+                        selectStyle(payload.s);
+                    }
+                    document.getElementById('input-recipient').value = payload.r || HOLIDAYS[holidayKey].defaultRecipient;
+                    document.getElementById('input-sender').value = payload.f || HOLIDAYS[holidayKey].defaultSender;
+                    document.getElementById('input-message').value = payload.m || HOLIDAYS[holidayKey].presets[0];
+                    updatePreview();
+                    updateCharCount();
 
-        function copyGreetingText() {
-            const data = HOLIDAYS[currentHoliday];
-            const rec = document.getElementById('input-recipient').value.trim() || data.defaultRecipient;
-            const snd = document.getElementById('input-sender').value.trim() || data.defaultSender;
-            const msg = document.getElementById('input-message').value.trim() || data.presets[0];
-            fallbackCopy(`${data.badge}\n\n${data.title}\nتقدیم به: ${rec}\n\n${msg}\n\nاز طرف: ${snd}\n\n🆔 کانال تلگرام: @vpnclientpro3`);
-            showToast('متن تبریک کپی شد!', '📝');
-        }
+                    // حالت گیرنده: مخفی کردن تب‌ها و پنل ویرایش
+                    document.getElementById('holiday-tabs-wrapper').classList.add('hidden');
+                    document.getElementById('customize-panel').classList.add('hidden');
+                    document.getElementById('btn-create-new').classList.remove('hidden');
+                    document.getElementById('page-heading').textContent = `یک نامه ${HOLIDAYS[holidayKey].label} برای شما!`;
+                    document.getElementById('page-subheading').textContent = `از طرف ${payload.f || 'یک دوست'} • در حال باز کردن خودکار نامه...`;
 
-        // شروع اولیه ایمن
-        window.addEventListener('DOMContentLoaded', () => {
-            switchHoliday('christmas');
-            animateCanvas();
-        });
+                    // باز شدن خودکار پاکت پس از ۱.۲ ثانیه
+                    setTimeout(() => {
+                        setEnvelopeOpen(true);
+                    }, 1200);
+                    return true;
+                } catch (e) {
+                    return false;
+                }
+            }
+
+            /* =====================================================
+               ابزارهای کمکی (کپی و Toast)
+               ===================================================== */
+            function showToast(text, icon = '✅') {
+                const toast = document.getElementById('toast');
+                document.getElementById('toast-text').textContent = text;
+                document.getElementById('toast-icon').textContent = icon;
+                toast.classList.add('show');
+                clearTimeout(toastTimeout);
+                toastTimeout = setTimeout(() => toast.classList.remove('show'), 2500);
+            }
+
+            function fallbackCopy(text) {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                try { document.execCommand('copy'); } catch (e) {}
+                document.body.removeChild(ta);
+            }
+
+            /* =====================================================
+               اتصال رویدادها (Event Listeners)
+               ===================================================== */
+            function bindEvents() {
+                document.getElementById('tab-christmas').addEventListener('click', () => switchHoliday('christmas'));
+                document.getElementById('tab-nowruz').addEventListener('click', () => switchHoliday('nowruz'));
+                document.getElementById('tab-halloween').addEventListener('click', () => switchHoliday('halloween'));
+
+                document.getElementById('envelope').addEventListener('click', () => {
+                    if (!isEnvelopeOpen) setEnvelopeOpen(true);
+                });
+                document.getElementById('card-click-shield').addEventListener('click', (e) => e.stopPropagation());
+
+                document.getElementById('btn-toggle-envelope').addEventListener('click', () => setEnvelopeOpen(!isEnvelopeOpen));
+                document.getElementById('btn-music').addEventListener('click', toggleMusic);
+                document.getElementById('btn-download').addEventListener('click', downloadCardPng);
+                document.getElementById('btn-share-link').addEventListener('click', buildShareLink);
+
+                document.getElementById('btn-copy-id').addEventListener('click', () => {
+                    fallbackCopy('@vpnclientpro3');
+                    showToast('آیدی @vpnclientpro3 کپی شد!', '📋');
+                });
+
+                document.getElementById('btn-copy-share-url').addEventListener('click', () => {
+                    const url = document.getElementById('share-url-input').value;
+                    if (url) {
+                        fallbackCopy(url);
+                        showToast('لینک اشتراک کپی شد!', '📋');
+                    }
+                });
+
+                document.getElementById('btn-copy-text').addEventListener('click', () => {
+                    const data = HOLIDAYS[currentHoliday];
+                    const rec = document.getElementById('input-recipient').value.trim() || data.defaultRecipient;
+                    const snd = document.getElementById('input-sender').value.trim() || data.defaultSender;
+                    const msg = document.getElementById('input-message').value.trim() || data.presets[0];
+                    fallbackCopy(`${data.badge}\n\n${data.title}\nتقدیم به: ${rec}\n\n${msg}\n\nاز طرف: ${snd}\n\n🆔 کانال تلگرام: @vpnclientpro3`);
+                    showToast('متن تبریک کپی شد!', '📝');
+                });
+
+                document.getElementById('btn-create-new').addEventListener('click', () => {
+                    document.getElementById('holiday-tabs-wrapper').classList.remove('hidden');
+                    document.getElementById('customize-panel').classList.remove('hidden');
+                    document.getElementById('btn-create-new').classList.add('hidden');
+                    document.getElementById('page-heading').textContent = 'یک نامه ویژه برای شما رسید!';
+                    document.getElementById('page-subheading').textContent = 'مناسبت مورد نظر را انتخاب کنید و روی پاکت نامه بزنید تا با افکت سه‌بعدی و موسیقی بی‌کلام باز شود.';
+                    setEnvelopeOpen(false);
+                });
+
+                document.getElementById('input-recipient').addEventListener('input', updatePreview);
+                document.getElementById('input-sender').addEventListener('input', updatePreview);
+                document.getElementById('input-message').addEventListener('input', () => {
+                    updatePreview();
+                    updateCharCount();
+                });
+
+                document.getElementById('btn-random-preset').addEventListener('click', pickRandomPreset);
+                document.getElementById('btn-save-custom').addEventListener('click', saveCustomMessage);
+                document.getElementById('btn-clear-custom').addEventListener('click', clearCustomMessage);
+            }
+
+            // راه‌اندازی اولیه
+            window.addEventListener('DOMContentLoaded', () => {
+                bindEvents();
+                const isShared = checkIncomingSharedCard();
+                if (!isShared) {
+                    switchHoliday('christmas');
+                }
+                animateCanvas();
+            });
+        })();
     </script>
 </body>
 </html>
